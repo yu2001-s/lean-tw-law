@@ -1,0 +1,193 @@
+import TwLaw.Kernel.Basic
+import TwLaw.Kernel.Index
+
+/-! Generated Taiwan legal definitions (PrefixU: 5 laws). -/
+
+namespace TwLaw.Generated.Laws
+
+def law_U0000001 : Law :=
+  { pcode := "U0000001", name := "審計部組織法", category := .statute, status := .inForce, blocks := [[
+    { no := "1", status := .inForce, subs := [("1", .inForce)] },
+    { no := "2", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce)] },
+    { no := "3", status := .inForce, subs := [("1", .inForce)] },
+    { no := "4", status := .inForce, subs := [("1", .inForce)] },
+    { no := "5", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce)] },
+    { no := "6", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce), ("1/8", .inForce), ("1/9", .inForce), ("1/10", .inForce)] },
+    { no := "7", status := .inForce, subs := [("1", .inForce)] },
+    { no := "8", status := .inForce, subs := [("1", .inForce)] },
+    { no := "9", status := .inForce, subs := [("1", .inForce)] },
+    { no := "10", status := .inForce, subs := [("1", .inForce)] },
+    { no := "11", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "12", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "13", status := .inForce, subs := [("1", .inForce)] },
+    { no := "14", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+    { no := "15", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "16", status := .inForce, subs := [("1", .inForce)] },
+    { no := "17", status := .inForce, subs := [("1", .inForce)] },
+    { no := "18", status := .inForce, subs := [("1", .inForce)] }
+  ]] }
+
+def law_U0000002 : Law :=
+  { pcode := "U0000002", name := "審計處室組織通則", category := .statute, status := .inForce, blocks := [[
+    { no := "1", status := .inForce, subs := [("1", .inForce)] },
+    { no := "2", status := .inForce, subs := [("1", .inForce)] },
+    { no := "3", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+    { no := "5", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "6", status := .inForce, subs := [("1", .inForce)] },
+    { no := "7", status := .inForce, subs := [("1", .inForce)] },
+    { no := "8", status := .inForce, subs := [("1", .inForce)] },
+    { no := "9", status := .inForce, subs := [("1", .inForce)] },
+    { no := "10", status := .inForce, subs := [("1", .inForce)] },
+    { no := "11", status := .inForce, subs := [("1", .inForce)] },
+    { no := "12", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "13", status := .inForce, subs := [("1", .inForce)] },
+    { no := "14", status := .inForce, subs := [("1", .inForce)] },
+    { no := "15", status := .inForce, subs := [("1", .inForce)] }
+  ]] }
+
+private def blk_U0010001_0 : List Art := [
+  { no := "1", status := .inForce, subs := [("1", .inForce)] },
+  { no := "2", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce), ("1/7", .inForce)] },
+  { no := "3", status := .inForce, subs := [("1", .inForce)] },
+  { no := "4", status := .inForce, subs := [("1", .inForce)] },
+  { no := "5", status := .inForce, subs := [("1", .inForce)] },
+  { no := "6", status := .inForce, subs := [("1", .inForce)] },
+  { no := "7", status := .inForce, subs := [("1", .inForce)] },
+  { no := "8", status := .inForce, subs := [("1", .inForce)] },
+  { no := "9", status := .inForce, subs := [("1", .inForce)] },
+  { no := "10", status := .inForce, subs := [("1", .inForce)] },
+  { no := "11", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "12", status := .inForce, subs := [("1", .inForce)] },
+  { no := "13", status := .inForce, subs := [("1", .inForce)] },
+  { no := "14", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "15", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "16", status := .inForce, subs := [("1", .inForce)] },
+  { no := "17", status := .inForce, subs := [("1", .inForce)] },
+  { no := "18", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "19", status := .inForce, subs := [("1", .inForce)] },
+  { no := "20", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "21", status := .inForce, subs := [("1", .inForce)] },
+  { no := "22", status := .inForce, subs := [("1", .inForce)] },
+  { no := "23", status := .inForce, subs := [("1", .inForce)] },
+  { no := "24", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "25", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "26", status := .inForce, subs := [("1", .inForce)] },
+  { no := "27", status := .inForce, subs := [("1", .inForce)] },
+  { no := "28", status := .inForce, subs := [("1", .inForce)] },
+  { no := "29", status := .inForce, subs := [("1", .inForce)] },
+  { no := "30", status := .inForce, subs := [("1", .inForce)] },
+  { no := "31", status := .inForce, subs := [("1", .inForce)] },
+  { no := "32", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "33", status := .inForce, subs := [("1", .inForce)] },
+  { no := "34", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+  { no := "35", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "36", status := .inForce, subs := [("1", .inForce)] },
+  { no := "37", status := .inForce, subs := [("1", .inForce)] },
+  { no := "38", status := .deleted },
+  { no := "39", status := .deleted },
+  { no := "40", status := .inForce, subs := [("1", .inForce)] },
+  { no := "41", status := .inForce, subs := [("1", .inForce)] },
+  { no := "42", status := .inForce, subs := [("1", .inForce)] },
+  { no := "43", status := .inForce, subs := [("1", .inForce)] },
+  { no := "44", status := .deleted },
+  { no := "45", status := .inForce, subs := [("1", .inForce)] },
+  { no := "46", status := .inForce, subs := [("1", .inForce)] },
+  { no := "47", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce)] },
+  { no := "48", status := .inForce, subs := [("1", .inForce)] },
+  { no := "49", status := .inForce, subs := [("1", .inForce)] },
+  { no := "50", status := .inForce, subs := [("1", .inForce)] },
+  { no := "51", status := .inForce, subs := [("1", .inForce)] },
+  { no := "52", status := .inForce, subs := [("1", .inForce)] },
+  { no := "53", status := .inForce, subs := [("1", .inForce)] },
+  { no := "54", status := .inForce, subs := [("1", .inForce)] },
+  { no := "55", status := .inForce, subs := [("1", .inForce)] },
+  { no := "56", status := .inForce, subs := [("1", .inForce)] },
+  { no := "57", status := .inForce, subs := [("1", .inForce)] },
+  { no := "58", status := .inForce, subs := [("1", .inForce)] },
+  { no := "59", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "60", status := .inForce, subs := [("1", .inForce)] },
+  { no := "61", status := .inForce, subs := [("1", .inForce)] },
+  { no := "62", status := .inForce, subs := [("1", .inForce)] },
+  { no := "63", status := .inForce, subs := [("1", .inForce)] },
+  { no := "64", status := .inForce, subs := [("1", .inForce)] }
+]
+private def blk_U0010001_1 : List Art := [
+  { no := "65", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce)] },
+  { no := "66", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce)] },
+  { no := "67", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("1/6", .inForce)] },
+  { no := "68", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce), ("1/3", .inForce), ("1/4", .inForce), ("1/5", .inForce), ("2", .inForce)] },
+  { no := "69", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+  { no := "70", status := .inForce, subs := [("1", .inForce)] },
+  { no := "71", status := .inForce, subs := [("1", .inForce)] },
+  { no := "72", status := .inForce, subs := [("1", .inForce)] },
+  { no := "73", status := .inForce, subs := [("1", .inForce)] },
+  { no := "74", status := .inForce, subs := [("1", .inForce)] },
+  { no := "75", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+  { no := "76", status := .inForce, subs := [("1", .inForce)] },
+  { no := "77", status := .inForce, subs := [("1", .inForce), ("1/1", .inForce), ("1/2", .inForce)] },
+  { no := "78", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+  { no := "79", status := .inForce, subs := [("1", .inForce)] },
+  { no := "80", status := .inForce, subs := [("1", .inForce)] },
+  { no := "81", status := .inForce, subs := [("1", .inForce)] },
+  { no := "82", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] }
+]
+def law_U0010001 : Law :=
+  { pcode := "U0010001", name := "審計法", category := .statute, status := .inForce, blocks := [blk_U0010001_0, blk_U0010001_1] }
+
+def law_U0010008 : Law :=
+  { pcode := "U0010008", name := "機關營繕工程及購置定製變賣財物稽察條例", category := .statute, status := .repealed, blocks := [[
+    { no := "1", status := .inForce, subs := [("1", .inForce)] },
+    { no := "2", status := .inForce, subs := [("1", .inForce)] },
+    { no := "3", status := .inForce, subs := [("1", .inForce)] },
+    { no := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "5", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)] },
+    { no := "6", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+    { no := "7", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("3/1", .inForce), ("3/2", .inForce), ("3/3", .inForce), ("3/4", .inForce), ("3/5", .inForce), ("3/6", .inForce)] },
+    { no := "8", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)] },
+    { no := "9", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "10", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+    { no := "11", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("4/1", .inForce), ("4/2", .inForce), ("4/3", .inForce), ("4/4", .inForce), ("4/5", .inForce), ("4/6", .inForce), ("4/7", .inForce), ("4/8", .inForce), ("4/9", .inForce), ("4/10", .inForce)] },
+    { no := "12", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce)] },
+    { no := "13", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "14", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "15", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce), ("6", .inForce), ("7", .inForce), ("8", .inForce), ("9", .inForce)] },
+    { no := "16", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "17", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "18", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "19", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "20", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+    { no := "21", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+    { no := "22", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "23", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "24", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+    { no := "25", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "26", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+    { no := "27", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+    { no := "28", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "29", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)] },
+    { no := "30", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce), ("5", .inForce)] },
+    { no := "31", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "32", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "33", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "34", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "35", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "36", status := .inForce, subs := [("1", .inForce)] },
+    { no := "37", status := .inForce, subs := [("1", .inForce)] }
+  ]] }
+
+def law_U0010011 : Law :=
+  { pcode := "U0010011", name := "審計機關審核團體私人領受公款補助辦法", category := .order, status := .repealed, blocks := [[
+    { no := "1", status := .inForce, subs := [("1", .inForce)] },
+    { no := "2", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "3", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "4", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+    { no := "5", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce), ("4", .inForce)] },
+    { no := "6", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+    { no := "7", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+    { no := "8", status := .inForce, subs := [("1", .inForce), ("2", .inForce)] },
+    { no := "9", status := .inForce, subs := [("1", .inForce), ("2", .inForce), ("3", .inForce)] },
+    { no := "10", status := .inForce, subs := [("1", .inForce)] }
+  ]] }
+
+end TwLaw.Generated.Laws

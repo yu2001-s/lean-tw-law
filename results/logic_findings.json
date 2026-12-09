@@ -1,0 +1,4170 @@
+{
+  "corpus_fetched_at": "2026-12-09T13:55:40+00:00",
+  "summary": {
+    "active_laws_scanned": 8283,
+    "zhunyong_article_edges": 10407,
+    "zhunyong_law_edges": 931,
+    "zhunyong_article_sccs": 2,
+    "zhunyong_article_sccs_statutes": 1,
+    "zhunyong_law_sccs": 0,
+    "zhunyong_law_sccs_all_statutes": 0,
+    "zhunyong_self_loops": 0,
+    "max_zhunyong_chain_hops": 5,
+    "total_fine_ranges_parsed": 2479,
+    "total_term_ranges_parsed": 625,
+    "inverted_fines_count": 0,
+    "inverted_terms_count": 0,
+    "anomalous_terms_count": 0,
+    "explicit_silver_penalty_articles": 1,
+    "legacy_silver_only_statutes_count": 14,
+    "mixed_currency_statutes_count": 9,
+    "tiny_statute_fines_count": 17,
+    "threshold_gaps_total": 30,
+    "threshold_gaps_statutes": 6,
+    "threshold_overlaps_total": 43,
+    "threshold_overlaps_statutes": 1,
+    "self_contradictory_bounds_total": 113,
+    "self_contradictory_bounds_statutes": 27
+  },
+  "zhunyong": {
+    "article_cycles": [
+      {
+        "scc_size": 2,
+        "cycle_length": 2,
+        "cross_law": false,
+        "involves_statute": true,
+        "edges": [
+          {
+            "from_pcode": "A0010053",
+            "from_law": "法院組織法",
+            "from_category": "法律",
+            "from_art": "86",
+            "to_pcode": "A0010053",
+            "to_law": "法院組織法",
+            "to_category": "法律",
+            "to_art": "94",
+            "quote": "第八十四條第四項、第八十八條、第八十九條、第九十一條、第九十四條及第九十五條之規定，於前項行公開程序之法庭準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0010053"
+          },
+          {
+            "from_pcode": "A0010053",
+            "from_law": "法院組織法",
+            "from_category": "法律",
+            "from_art": "94",
+            "to_pcode": "A0010053",
+            "to_law": "法院組織法",
+            "to_category": "法律",
+            "to_art": "86",
+            "quote": "第八十四條至第九十三條有關審判長之規定，於受命法官、受託法官執行職務時準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0010053"
+          }
+        ]
+      },
+      {
+        "scc_size": 2,
+        "cycle_length": 2,
+        "cross_law": false,
+        "involves_statute": false,
+        "edges": [
+          {
+            "from_pcode": "G0340147",
+            "from_law": "金融機構執行共同申報及盡職審查作業辦法",
+            "from_category": "命令",
+            "from_art": "37",
+            "to_pcode": "G0340147",
+            "to_law": "金融機構執行共同申報及盡職審查作業辦法",
+            "to_category": "命令",
+            "to_art": "38",
+            "quote": "依前條第一項第二款審查帳戶持有人電子紀錄僅有該款第六目所定指標者，準用第三十八條第三項規定審查紙本紀錄，或取得帳戶持有人提供之自我證明文件或證明文據，以認定該帳戶持有人居住之國家或地區",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340147"
+          },
+          {
+            "from_pcode": "G0340147",
+            "from_law": "金融機構執行共同申報及盡職審查作業辦法",
+            "from_category": "命令",
+            "from_art": "38",
+            "to_pcode": "G0340147",
+            "to_law": "金融機構執行共同申報及盡職審查作業辦法",
+            "to_category": "命令",
+            "to_art": "37",
+            "quote": "對高資產帳戶之電子紀錄搜尋及紙本紀錄搜尋結果，準用第三十七條規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340147"
+          }
+        ]
+      }
+    ],
+    "law_cycles": [],
+    "self_loops": [],
+    "deepest_chains": [
+      {
+        "hop_count": 5,
+        "distinct_laws": 3,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "D0080083",
+            "from_law": "性侵害犯罪加害人身心治療輔導及教育辦法",
+            "from_category": "命令",
+            "from_art": "20",
+            "to_pcode": "D0080079",
+            "to_law": "性侵害犯罪防治法",
+            "to_category": "法律",
+            "to_art": "7",
+            "quote": "本法第七條第一項、第三十一條第五項及第六項所定之人",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080083"
+          },
+          {
+            "from_pcode": "D0080079",
+            "from_law": "性侵害犯罪防治法",
+            "from_category": "法律",
+            "from_art": "7",
+            "to_pcode": "D0080079",
+            "to_law": "性侵害犯罪防治法",
+            "to_category": "法律",
+            "to_art": "24",
+            "quote": "刑法第三百十九條之一至第三百十九條之四案件，準用第八條、第九條、第十二條、第十三條、第十五條、第十六條、第十八條至第二十八條規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080079"
+          },
+          {
+            "from_pcode": "D0080079",
+            "from_law": "性侵害犯罪防治法",
+            "from_category": "法律",
+            "from_art": "24",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "171",
+            "quote": "其經傳喚到庭陳述之意見，得為證據，並準用刑事訴訟法第一百六十三條至第一百七十一條、第一百七十五條及第一百九十九條規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080079"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "171",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "165-1",
+            "quote": "法院或受命法官於審判期日前為第二百七十三條第一項或第二百七十六條之訊問者，準用第一百六十四條至第一百七十條之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "165-1",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "165",
+            "quote": "前條之規定，於文書外之證物有與文書相同之效用者，準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 5,
+        "distinct_laws": 3,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "G0400038",
+            "from_law": "證券投資人及期貨交易人保護法",
+            "from_category": "法律",
+            "from_art": "10-2",
+            "to_pcode": "G0400001",
+            "to_law": "證券交易法",
+            "to_category": "法律",
+            "to_art": "165-1",
+            "quote": "前條規定，於證券交易法第一百六十五條之一所定之外國公司，準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400038"
+          },
+          {
+            "from_pcode": "G0400001",
+            "from_law": "證券交易法",
+            "from_category": "法律",
+            "from_art": "165-1",
+            "to_pcode": "G0400001",
+            "to_law": "證券交易法",
+            "to_category": "法律",
+            "to_art": "14-4",
+            "quote": "外國公司所發行之股票，首次經證券交易所或證券櫃檯買賣中心同意上市、上櫃買賣或登錄興櫃時，其股票未在國外證券交易所交易者，除主管機關另有規定外，其有價證券之募集、發行、私募及買賣之管理、監督，準用第五條至第八條、第十三條至第十四條之一、第十四條之二第一項至第四項、第六項、第十四條之三、第十四條之四第一項、第二項、第五項、…",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400001"
+          },
+          {
+            "from_pcode": "G0400001",
+            "from_law": "證券交易法",
+            "from_category": "法律",
+            "from_art": "14-4",
+            "to_pcode": "J0080001",
+            "to_law": "公司法",
+            "to_category": "法律",
+            "to_art": "227",
+            "quote": "對獨立董事提起訴訟準用公司法第二百十四條、第二百十五條及第二百二十七條但書規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400001"
+          },
+          {
+            "from_pcode": "J0080001",
+            "from_law": "公司法",
+            "from_category": "法律",
+            "from_art": "227",
+            "to_pcode": "J0080001",
+            "to_law": "公司法",
+            "to_category": "法律",
+            "to_art": "196",
+            "quote": "第一百九十六條至第二百條、第二百零八條之一、第二百十四條及第二百十五條之規定，於監察人準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001"
+          },
+          {
+            "from_pcode": "J0080001",
+            "from_law": "公司法",
+            "from_category": "法律",
+            "from_art": "196",
+            "to_pcode": "J0080001",
+            "to_law": "公司法",
+            "to_category": "法律",
+            "to_art": "29",
+            "quote": "第二十九條第二項之規定，",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001"
+          }
+        ]
+      },
+      {
+        "hop_count": 5,
+        "distinct_laws": 1,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "208",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "204",
+            "quote": "法院或檢察官得囑託醫院、學校或其他相當之機關、機構或團體為鑑定，或審查他人之鑑定，除本條另有規定外，準用第二百零三條至第二百零六條之一之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "204",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "215",
+            "quote": "十九條、第二百十五條、第二百",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "215",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "178",
+            "quote": "行前項檢查，得傳喚其人到場或指定之其他處所，並準用第七十二條、第七十三條、第一百七十五條及第一百七十八條之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "178",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "77",
+            "quote": "拘提證人，準用第七十七條至第八十三條及第八十九條至第九十一條之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "77",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "71",
+            "quote": "第七十一條第三項及第四項之規定，",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 4,
+        "distinct_laws": 3,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "K0070064",
+            "from_law": "臺灣地區與大陸地區海運直航許可管理辦法",
+            "from_category": "命令",
+            "from_art": "5",
+            "to_pcode": "K0070001",
+            "to_law": "航業法",
+            "to_category": "法律",
+            "to_art": "32",
+            "quote": "大陸地區船舶運送業經營臺灣地區與大陸地區海運客貨直航業務，其在臺灣地區攬載客貨、代理登記、設立分公司、申報運價表、申報加入為國際聯營組織會員、合作營運、提供查核文件等管理事項，準用航業法第十七條、第二十三條至第二十九條、第三十四條、第三十五條、第三十七條至第四十條、第五十七條至第六十條、第六十二條、船舶運送業及船舶出租…",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070064"
+          },
+          {
+            "from_pcode": "K0070001",
+            "from_law": "航業法",
+            "from_category": "法律",
+            "from_art": "32",
+            "to_pcode": "K0070001",
+            "to_law": "航業法",
+            "to_category": "法律",
+            "to_art": "14",
+            "quote": "第十三條、第十四條、第十九條至第二十六條、第三十四條及第三十五條規定，於在中華民國設有分公司或委託中華民國船務代理業代為處理船舶客貨運送業務之外國籍船舶運送業，準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070001"
+          },
+          {
+            "from_pcode": "K0070001",
+            "from_law": "航業法",
+            "from_category": "法律",
+            "from_art": "14",
+            "to_pcode": "G0390002",
+            "to_law": "保險法",
+            "to_category": "法律",
+            "to_art": "135",
+            "quote": "第一款及第一百三十五條準用第一",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070001"
+          },
+          {
+            "from_pcode": "G0390002",
+            "from_law": "保險法",
+            "from_category": "法律",
+            "from_art": "135",
+            "to_pcode": "G0390002",
+            "to_law": "保險法",
+            "to_category": "法律",
+            "to_art": "102",
+            "quote": "第一百零二條至第一百零五條、第一百零七條、第一百零七條之一、第一百十條至第一百十六條、第一百二十三條、第一百二十四條及第一百二十五條第二項，於傷害保險準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390002"
+          }
+        ]
+      },
+      {
+        "hop_count": 4,
+        "distinct_laws": 2,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "B0010048",
+            "from_law": "家事事件法",
+            "from_category": "法律",
+            "from_art": "126",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "107",
+            "quote": "零三條及第一百零七條第一項之規定，",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048"
+          },
+          {
+            "from_pcode": "B0010048",
+            "from_law": "家事事件法",
+            "from_category": "法律",
+            "from_art": "107",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "101",
+            "quote": "前項命給付扶養費之方法，準用第九十九條至第一百零三條規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048"
+          },
+          {
+            "from_pcode": "B0010048",
+            "from_law": "家事事件法",
+            "from_category": "法律",
+            "from_art": "101",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "380",
+            "quote": "第一項及第二項之和解有無效或得撤銷之原因者，聲請人或相對人得請求依原程序繼續審理，並準用民事訴訟法第三百八十條第三項之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048"
+          },
+          {
+            "from_pcode": "B0010001",
+            "from_law": "民事訴訟法",
+            "from_category": "法律",
+            "from_art": "380",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "500",
+            "quote": "第五百條至第五百零二條及第五百零六條之規定，於第二項情形準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 3,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "A0030155",
+            "from_law": "公務員懲戒法",
+            "from_category": "法律",
+            "from_art": "84",
+            "to_pcode": "A0030154",
+            "to_law": "行政訴訟法",
+            "to_category": "法律",
+            "to_art": "272",
+            "quote": "行政訴訟法第二百六十六條、第二百六十九條、第二百七十一條、第二百七十二條之規定，於本節準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030155"
+          },
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "272",
+            "to_pcode": "A0030154",
+            "to_law": "行政訴訟法",
+            "to_category": "法律",
+            "to_art": "263-4",
+            "quote": "除本編別有規定外，第二百四十九條第三項至第五項、第二百五十六條之一、第二百六十一條之一、第二百六十三條之二至第二百六十三條之四規定，於抗告程序準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          },
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "263-4",
+            "to_pcode": "A0010055",
+            "to_law": "行政法院組織法",
+            "to_category": "法律",
+            "to_art": "15-4",
+            "quote": "其程序準用行政法院組織法第十五條之四規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 3,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "A0030318",
+            "from_law": "懲戒法院訴訟文書使用科技設備傳送辦法",
+            "from_category": "命令",
+            "from_art": "1",
+            "to_pcode": "A0030154",
+            "to_law": "行政訴訟法",
+            "to_category": "法律",
+            "to_art": "176",
+            "quote": "本辦法依法官法第六十條、公務員懲戒法第九十九條準用行政訴訟法第五十七條第四項、第八十三條第二項、第一百五十六條及第一百七十六條再準用民事訴訟法第三百零五條第八項訂定之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030318"
+          },
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "176",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "301",
+            "quote": "民事訴訟法第二百十五條、第二百十七條至第二百十九條、第二百七十八條、第二百八十一條、第二百八十二條、第二百八十四條至第二百八十六條、第二百九十一條至第二百九十三條、第二百九十五條、第二百九十六條、第二百九十六條之一、第二百九十八條至第三百零一條、第三百零四條、第三百零九條、第三百十條、第三百十三條、第三百十三條之一、第…",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          },
+          {
+            "from_pcode": "B0010001",
+            "from_law": "民事訴訟法",
+            "from_category": "法律",
+            "from_art": "301",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "300",
+            "quote": "前條第二項之規定，",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 3,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "A0030318",
+            "from_law": "懲戒法院訴訟文書使用科技設備傳送辦法",
+            "from_category": "命令",
+            "from_art": "9",
+            "to_pcode": "A0030154",
+            "to_law": "行政訴訟法",
+            "to_category": "法律",
+            "to_art": "132",
+            "quote": "依法官法第六十條、第八十九條第八項、公務員懲戒法第九十九條準用行政訴訟法第一百三十二條再準用民事訴訟法第二百六十五條至第二百六十七條之規定，當事人提出之文書或添具之事證，除傳送至懲戒法院外，應將繕本或影本以適當方式直接通知他造",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030318"
+          },
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "132",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "271-1",
+            "quote": "民事訴訟法第一百九十五條至第一百九十七條、第二百條、第二百零一條、第二百零四條、第二百零六條、第二百零八條、第二百十條、第二百十一條、第二百十三條第二項、第二百十四條、第二百十五條、第二百十七條至第二百十九條、第二百六十五條至第二百六十八條之一、第二百六十八條之二、第二百七十條第一項、第二百七十條之一至第二百七十一條之…",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          },
+          {
+            "from_pcode": "B0010001",
+            "from_law": "民事訴訟法",
+            "from_category": "法律",
+            "from_art": "271-1",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "270-1",
+            "quote": "前二條之規定，於行獨任審判之訴訟事件準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 3,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "B0010008",
+            "from_law": "非訟事件法",
+            "from_category": "法律",
+            "from_art": "189",
+            "to_pcode": "J0080001",
+            "to_law": "公司法",
+            "to_category": "法律",
+            "to_art": "351",
+            "quote": "第二項及第三百五十一條協定之認",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010008"
+          },
+          {
+            "from_pcode": "J0080001",
+            "from_law": "公司法",
+            "from_category": "法律",
+            "from_art": "351",
+            "to_pcode": "J0080001",
+            "to_law": "公司法",
+            "to_category": "法律",
+            "to_art": "350",
+            "quote": "協定在實行上遇有必要時，得變更其條件，其變更準用前四條之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001"
+          },
+          {
+            "from_pcode": "J0080001",
+            "from_law": "公司法",
+            "from_category": "法律",
+            "from_art": "350",
+            "to_pcode": "B0010006",
+            "to_law": "破產法",
+            "to_category": "法律",
+            "to_art": "136",
+            "quote": "破產法第一百三十六條之規定，於第一項協定準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 2,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "228-6",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "420-1",
+            "quote": "民事訴訟法第八十四條第一項、第四百零七條第一項、第四百零七條之一、第四百十條、第四百十三條、第四百十四條、第四百二十條、第四百二十條之一第二項、第三項、第四百二十一條第一項、第四百二十二條及第四百二十六條之規定，於本節準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          },
+          {
+            "from_pcode": "B0010001",
+            "from_law": "民事訴訟法",
+            "from_category": "法律",
+            "from_art": "420-1",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "380",
+            "quote": "第二項調解有無效或得撤銷之原因者，準用第三百八十條第二項規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010001"
+          },
+          {
+            "from_pcode": "B0010001",
+            "from_law": "民事訴訟法",
+            "from_category": "法律",
+            "from_art": "380",
+            "to_pcode": "B0010001",
+            "to_law": "民事訴訟法",
+            "to_category": "法律",
+            "to_art": "500",
+            "quote": "第五百條至第五百零二條及第五百零六條之規定，於第二項情形準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 2,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "A0030268",
+            "from_law": "法官法施行細則",
+            "from_category": "命令",
+            "from_art": "46",
+            "to_pcode": "A0030268",
+            "to_law": "法官法施行細則",
+            "to_category": "命令",
+            "to_art": "37",
+            "quote": "指第三十七條各款年資",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030268"
+          },
+          {
+            "from_pcode": "A0030268",
+            "from_law": "法官法施行細則",
+            "from_category": "命令",
+            "from_art": "37",
+            "to_pcode": "A0030243",
+            "to_law": "法官法",
+            "to_category": "法律",
+            "to_art": "89",
+            "quote": "政人員年資及本法第八十九條第一項準用第七",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030268"
+          },
+          {
+            "from_pcode": "A0030243",
+            "from_law": "法官法",
+            "from_category": "法律",
+            "from_art": "89",
+            "to_pcode": "A0030243",
+            "to_law": "法官法",
+            "to_category": "法律",
+            "to_art": "44",
+            "quote": "本法第一條第二項、第三項、第六條、第十二條、第十三條第二項、第十五條、第十六條第一款、第二款、第四款、第五款、第十七條、第十八條、第四十二條第一項、第二項、第四項、第四十三條第一項至第三項、第五項、第四十四條至第四十六條、第四十九條、第五十條、第五十條之一、第七十一條、第七十三條至第七十五條、第七十六條第一項、第四項、…",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030243"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 2,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "B0010056",
+            "from_law": "家事非訟事件暫時處分類型及方法辦法",
+            "from_category": "命令",
+            "from_art": "19",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "184",
+            "quote": "法院受理本法第一百八十四條第一項第一款及第二款之保護安",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010056"
+          },
+          {
+            "from_pcode": "B0010048",
+            "from_law": "家事事件法",
+            "from_category": "法律",
+            "from_art": "184",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "108",
+            "quote": "除法律別有規定外，第一百零六條、第一百零八條、第一百六十五條、第一百六十六條、第一百六十九條及第一百七十一條之規定，於前項事件準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048"
+          },
+          {
+            "from_pcode": "B0010048",
+            "from_law": "家事事件法",
+            "from_category": "法律",
+            "from_art": "108",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "17",
+            "quote": "前項兒童及少年心理或其他專業人士之報酬，準用第十七條第三項規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 2,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "B0010056",
+            "from_law": "家事非訟事件暫時處分類型及方法辦法",
+            "from_category": "命令",
+            "from_art": "20",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "185",
+            "quote": "法院受理本法第一百八十五條第一項第四款所列事件",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010056"
+          },
+          {
+            "from_pcode": "B0010048",
+            "from_law": "家事事件法",
+            "from_category": "法律",
+            "from_art": "185",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "108",
+            "quote": "零六條、第一百零八條、第一百",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048"
+          },
+          {
+            "from_pcode": "B0010048",
+            "from_law": "家事事件法",
+            "from_category": "法律",
+            "from_art": "108",
+            "to_pcode": "B0010048",
+            "to_law": "家事事件法",
+            "to_category": "法律",
+            "to_art": "17",
+            "quote": "前項兒童及少年心理或其他專業人士之報酬，準用第十七條第三項規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010048"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 2,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "C0010011",
+            "from_law": "少年事件處理法",
+            "from_category": "法律",
+            "from_art": "43",
+            "to_pcode": "C0010011",
+            "to_law": "少年事件處理法",
+            "to_category": "法律",
+            "to_art": "42",
+            "quote": "十一條及前條之裁定準",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010011"
+          },
+          {
+            "from_pcode": "C0010011",
+            "from_law": "少年事件處理法",
+            "from_category": "法律",
+            "from_art": "42",
+            "to_pcode": "C0010011",
+            "to_law": "少年事件處理法",
+            "to_category": "法律",
+            "to_art": "26",
+            "quote": "於第二十六條、第二十八條、第二十九條第一項、第四十一條第一項、第四十四條第一項、第五十一條第三項、第五十五條第一項、第四項、第五十五條之二第二項至第五項、第五十五條之三、第五十六條第一項及第三項情形準用",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010011"
+          },
+          {
+            "from_pcode": "C0010011",
+            "from_law": "少年事件處理法",
+            "from_category": "法律",
+            "from_art": "26",
+            "to_pcode": "I0050005",
+            "to_law": "犯罪被害人權益保障法",
+            "to_category": "法律",
+            "to_art": "3",
+            "quote": "犯罪被害人權益保障法第三條第一款第二目、第三款、第六款、第三十七條、第三十八條、第四十條及第四十二條之規定，於前二項情形，準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010011"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 2,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "C0010011",
+            "from_law": "少年事件處理法",
+            "from_category": "法律",
+            "from_art": "64-1",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "432",
+            "quote": "刑事訴訟法第四百二十三條、第四百二十九條、第四百三十條前段、第四百三十一條至第四百三十四條、第四百三十五條第一項、第二項、第四百三十六條之規定，於前項之重新審理程序準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010011"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "432",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "358",
+            "quote": "第三百五十八條及第三百六十條之規定，於聲請再審及其撤回準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "358",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "351",
+            "quote": "第三百五十一條之規定，於被告捨棄上訴權或撤回上訴準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 1,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "228-5",
+            "to_pcode": "A0030154",
+            "to_law": "行政訴訟法",
+            "to_category": "法律",
+            "to_art": "228",
+            "quote": "第八十五條、第八十七條第二項、第三項、第一百三十條之一、第二百二十條、第二百二十一條第二項、第三項、第二百二十二條至第二百二十八條之一之規定，於本節準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          },
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "228",
+            "to_pcode": "A0030154",
+            "to_law": "行政訴訟法",
+            "to_category": "法律",
+            "to_art": "226",
+            "quote": "第二百二十四條至第二百二十六條之規定，於前條第一項情形準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          },
+          {
+            "from_pcode": "A0030154",
+            "from_law": "行政訴訟法",
+            "from_category": "法律",
+            "from_art": "226",
+            "to_pcode": "A0030154",
+            "to_law": "行政訴訟法",
+            "to_category": "法律",
+            "to_art": "282",
+            "quote": "因請求繼續審判而變更和解內容者，準用第二百八十二條之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030154"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 1,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "B0010004",
+            "from_law": "強制執行法",
+            "from_category": "法律",
+            "from_art": "60-1",
+            "to_pcode": "B0010004",
+            "to_law": "強制執行法",
+            "to_category": "法律",
+            "to_art": "117",
+            "quote": "查封之有價證券，執行法院認為適當時，得不經拍賣程序，準用第一百十五條至第一百十七條之規定處理之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010004"
+          },
+          {
+            "from_pcode": "B0010004",
+            "from_law": "強制執行法",
+            "from_category": "法律",
+            "from_art": "117",
+            "to_pcode": "B0010004",
+            "to_law": "強制執行法",
+            "to_category": "法律",
+            "to_art": "116-1",
+            "quote": "對於前三節及第一百十五條至前條所定以外之財產權執行時，準用第一百十五條至前條之規定，執行法院並得酌量情形，命令讓與或管理，而以讓與價金或管理之收益清償債權人",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010004"
+          },
+          {
+            "from_pcode": "B0010004",
+            "from_law": "強制執行法",
+            "from_category": "法律",
+            "from_art": "116-1",
+            "to_pcode": "B0010004",
+            "to_law": "強制執行法",
+            "to_category": "法律",
+            "to_art": "116",
+            "quote": "就債務人基於債權或物權，得請求第三人交付或移轉船舶或航空器之權利為執行時，準用前條之規定辦理，並依關於船舶或航空器執行之規定執行之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010004"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 1,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "B0010010",
+            "from_law": "公證法",
+            "from_category": "法律",
+            "from_art": "91",
+            "to_pcode": "B0010010",
+            "to_law": "公證法",
+            "to_category": "法律",
+            "to_art": "89",
+            "quote": "十七條、第八十九條第三項之規定，",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010010"
+          },
+          {
+            "from_pcode": "B0010010",
+            "from_law": "公證法",
+            "from_category": "法律",
+            "from_art": "89",
+            "to_pcode": "B0010010",
+            "to_law": "公證法",
+            "to_category": "法律",
+            "to_art": "77",
+            "quote": "第七十三條、第七十六條、第七十七條之規定，於依前項為請求時準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010010"
+          },
+          {
+            "from_pcode": "B0010010",
+            "from_law": "公證法",
+            "from_category": "法律",
+            "from_art": "77",
+            "to_pcode": "B0010010",
+            "to_law": "公證法",
+            "to_category": "法律",
+            "to_art": "76",
+            "quote": "前條第二項、第三項之規定，",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010010"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 1,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "117-1",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "117",
+            "quote": "前二條之規定，於檢察官依第九十三條第三項但書或第二百二十八條第四項逕命具保、責付、限制住居，或法院依第一百零一條之二逕命具保、責付、限制住居之情形，準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "117",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "103",
+            "quote": "法院依第一項之規定命再執行羈押時，準用第一百零三條第一項之規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "103",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "81",
+            "quote": "第八十一條、第八十九條及第九十條之規定，於執行羈押準用之",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          }
+        ]
+      },
+      {
+        "hop_count": 3,
+        "distinct_laws": 1,
+        "involves_statute": true,
+        "hops": [
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "481-7",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "481-6",
+            "quote": "二、聲請宣告非拘束人身自由之保安處分者，準用前條第一項及第二項規定",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "481-6",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "481-3",
+            "quote": "法院受理第四百八十一條第一項第二款所列處分之聲請，有下列情形之一，準用前三條之規定：",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          },
+          {
+            "from_pcode": "C0010001",
+            "from_law": "刑事訴訟法",
+            "from_category": "法律",
+            "from_art": "481-3",
+            "to_pcode": "C0010001",
+            "to_law": "刑事訴訟法",
+            "to_category": "法律",
+            "to_art": "31",
+            "quote": "第四百八十一條第一項第一款之聲請，有下列情形之一，且未經選任辯護人者，法院應指定公設辯護人或律師為其辯護，並準用第三十一條第二項及第四項之規定：",
+            "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010001"
+          }
+        ]
+      }
+    ]
+  },
+  "penalties": {
+    "stats": {
+      "total_fine_ranges_parsed": 2479,
+      "total_term_ranges_parsed": 625,
+      "inverted_fines_count": 0,
+      "inverted_terms_count": 0,
+      "anomalous_terms_count": 0,
+      "explicit_silver_penalty_articles": 1,
+      "legacy_silver_only_statutes_count": 14,
+      "mixed_currency_statutes_count": 9,
+      "tiny_statute_fines_count": 17
+    },
+    "inverted_fines": [],
+    "inverted_terms": [],
+    "anomalous_terms": [],
+    "silver_penalties": [
+      {
+        "pcode": "C0000003",
+        "law_name": "妨害國幣懲治條例",
+        "category": "法律",
+        "art_no": "1",
+        "currency": "國幣",
+        "is_penalty": true,
+        "quote": "本條例所稱國幣，係指中華民國境內，由中央政府或其授權機構所發行之紙幣或硬幣。\r 在本",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000003"
+      }
+    ],
+    "legacy_yuan_statutes": [
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "modified_date": "20020626",
+        "legacy_fine_count": 18,
+        "legacy_examples": [
+          {
+            "art_no": "17",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一百元以下罰鍰"
+          },
+          {
+            "art_no": "17",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一千元以下罰鍰"
+          },
+          {
+            "art_no": "17",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處八百元以下罰鍰"
+          },
+          {
+            "art_no": "17",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處二百元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "F0070001",
+        "law_name": "要塞堡壘地帶法",
+        "category": "法律",
+        "modified_date": "20020417",
+        "legacy_fine_count": 6,
+        "legacy_examples": [
+          {
+            "art_no": "9",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或五百元以下罰金"
+          },
+          {
+            "art_no": "10",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處十月以下有期徒刑、拘役或三百元以下罰金"
+          },
+          {
+            "art_no": "12",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處三年以下有期徒刑、拘役或一千元以下罰金"
+          },
+          {
+            "art_no": "12",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處六月以下有期徒刑拘役或一百元以下罰金"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0070001"
+      },
+      {
+        "pcode": "D0070105",
+        "law_name": "國家公園法",
+        "category": "法律",
+        "modified_date": "20101208",
+        "legacy_fine_count": 4,
+        "legacy_examples": [
+          {
+            "art_no": "24",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處六月以下有期徒刑、拘役或一千元以下罰金"
+          },
+          {
+            "art_no": "25",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一千元以下罰鍰"
+          },
+          {
+            "art_no": "25",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或一千元以下罰金"
+          },
+          {
+            "art_no": "26",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一千元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070105"
+      },
+      {
+        "pcode": "J0020008",
+        "law_name": "礦場安全法",
+        "category": "法律",
+        "modified_date": "20001115",
+        "legacy_fine_count": 4,
+        "legacy_examples": [
+          {
+            "art_no": "40",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處五年以下有期徒刑、拘役或科或併科五萬元以下罰金"
+          },
+          {
+            "art_no": "41",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處三年以下有期徒刑、拘役或科或併科三萬元以下罰金"
+          },
+          {
+            "art_no": "42",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或科或併科一萬元以下罰金"
+          },
+          {
+            "art_no": "43",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "得處五千元以上二萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020008"
+      },
+      {
+        "pcode": "J0160001",
+        "law_name": "原子能法",
+        "category": "法律",
+        "modified_date": "19711224",
+        "legacy_fine_count": 3,
+        "legacy_examples": [
+          {
+            "art_no": "30",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處三年以下有期徒刑、拘役或科或併科一萬元以下罰金"
+          },
+          {
+            "art_no": "31",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "科學與技術合作之契約者，處三年以下有期徒刑、拘役或科或併科五千元以下罰金"
+          },
+          {
+            "art_no": "32",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或科或併科三千元以下罰金"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0160001"
+      },
+      {
+        "pcode": "B0000001",
+        "law_name": "民法",
+        "category": "法律",
+        "modified_date": "20260817",
+        "legacy_fine_count": 2,
+        "legacy_examples": [
+          {
+            "art_no": "33",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "得處以五千元以下之罰鍰"
+          },
+          {
+            "art_no": "43",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "得處以五千元以下之罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001"
+      },
+      {
+        "pcode": "D0060008",
+        "law_name": "耕地三七五減租條例",
+        "category": "法律",
+        "modified_date": "20020515",
+        "legacy_fine_count": 2,
+        "legacy_examples": [
+          {
+            "art_no": "23",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處拘役或科四百元以上四千元以下罰金"
+          },
+          {
+            "art_no": "24",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處拘役或科四百元以上四千元以下罰金"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060008"
+      },
+      {
+        "pcode": "D0060019",
+        "law_name": "農地重劃條例",
+        "category": "法律",
+        "modified_date": "20110615",
+        "legacy_fine_count": 2,
+        "legacy_examples": [
+          {
+            "art_no": "39",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或二千元以下罰金"
+          },
+          {
+            "art_no": "40",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處三年以下有期徒刑、拘役或科或併科五千元以下罰金"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060019"
+      },
+      {
+        "pcode": "N0040001",
+        "law_name": "職工福利金條例",
+        "category": "法律",
+        "modified_date": "20150701",
+        "legacy_fine_count": 2,
+        "legacy_examples": [
+          {
+            "art_no": "11",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處負責人以一千元以下罰鍰"
+          },
+          {
+            "art_no": "12",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處負責人以五百元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0040001"
+      },
+      {
+        "pcode": "B0010006",
+        "law_name": "破產法",
+        "category": "法律",
+        "modified_date": "20180613",
+        "legacy_fine_count": 1,
+        "legacy_examples": [
+          {
+            "art_no": "153",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或五百元以下之罰金"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010006"
+      },
+      {
+        "pcode": "G0340091",
+        "law_name": "印花稅法",
+        "category": "法律",
+        "modified_date": "20020515",
+        "legacy_fine_count": 1,
+        "legacy_examples": [
+          {
+            "art_no": "23",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處罰外，應按情節輕重，處一千元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340091"
+      },
+      {
+        "pcode": "H0070002",
+        "law_name": "強迫入學條例",
+        "category": "法律",
+        "modified_date": "20190417",
+        "legacy_fine_count": 1,
+        "legacy_examples": [
+          {
+            "art_no": "9",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一百元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070002"
+      },
+      {
+        "pcode": "L0070001",
+        "law_name": "優生保健法",
+        "category": "法律",
+        "modified_date": "20090708",
+        "legacy_fine_count": 1,
+        "legacy_examples": [
+          {
+            "art_no": "12",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一萬元以上三萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070001"
+      },
+      {
+        "pcode": "N0030010",
+        "law_name": "勞動契約法",
+        "category": "法律",
+        "modified_date": "19361225",
+        "legacy_fine_count": 1,
+        "legacy_examples": [
+          {
+            "art_no": "41",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "得處以五十元以下之罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030010"
+      }
+    ],
+    "mixed_currency_statutes": [
+      {
+        "pcode": "J0110055",
+        "law_name": "自來水法",
+        "category": "法律",
+        "modified_date": "20260105",
+        "legacy_fine_count": 14,
+        "ntd_fine_count": 13,
+        "legacy_examples": [
+          {
+            "art_no": "96",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或五百元以下罰金"
+          },
+          {
+            "art_no": "98",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處五年以下有期徒刑、拘役或五百元以下罰金"
+          },
+          {
+            "art_no": "99",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一千元以上三千元以下罰鍰"
+          },
+          {
+            "art_no": "100",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一千元以下罰鍰"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "97",
+            "quote": "處五年以下有期徒刑、拘役或科或併科新臺幣一百萬元以下罰金"
+          },
+          {
+            "art_no": "97",
+            "quote": "處五年以上十二年以下有期徒刑，得併科新臺幣一千萬元以下罰金"
+          },
+          {
+            "art_no": "97",
+            "quote": "處三年以上十年以下有期徒刑，得併科新臺幣五百萬元以下罰金"
+          },
+          {
+            "art_no": "97-1",
+            "quote": "處一年以上七年以下有期徒刑，得併科新臺幣一千萬元以下罰金"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110055"
+      },
+      {
+        "pcode": "J0110001",
+        "law_name": "水利法",
+        "category": "法律",
+        "modified_date": "20231129",
+        "legacy_fine_count": 8,
+        "ntd_fine_count": 30,
+        "legacy_examples": [
+          {
+            "art_no": "92",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處六千元以上三萬元以下罰鍰"
+          },
+          {
+            "art_no": "92",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處三年以下有期徒刑、拘役或科或併科四千元以上二萬元以下罰金"
+          },
+          {
+            "art_no": "92",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處五年以下有期徒刑，得併科六千元以上三萬元以下罰金"
+          },
+          {
+            "art_no": "93",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處四千元以上二萬元以下罰鍰"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "91",
+            "quote": "處五年以下有期徒刑、拘役或科或併科新臺幣一百萬元以下罰金"
+          },
+          {
+            "art_no": "91",
+            "quote": "處五年以上十二年以下有期徒刑，得併科新臺幣一千萬元以下罰金"
+          },
+          {
+            "art_no": "91",
+            "quote": "處三年以上十年以下有期徒刑，得併科新臺幣五百萬元以下罰金"
+          },
+          {
+            "art_no": "91-2",
+            "quote": "處新臺幣十五萬元以上三百萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110001"
+      },
+      {
+        "pcode": "D0070109",
+        "law_name": "建築法",
+        "category": "法律",
+        "modified_date": "20220511",
+        "legacy_fine_count": 6,
+        "ntd_fine_count": 12,
+        "legacy_examples": [
+          {
+            "art_no": "85",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處以六千元以上三萬元以下罰鍰"
+          },
+          {
+            "art_no": "85",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或科或併科三萬元以下罰金"
+          },
+          {
+            "art_no": "86",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一萬元以下罰鍰"
+          },
+          {
+            "art_no": "88",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處其承造人或監造人三千元以上一萬五千元以下罰鍰"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "87",
+            "quote": "處起造人、承造人或監造人新臺幣九千元以下罰鍰"
+          },
+          {
+            "art_no": "91",
+            "quote": "處建築物所有權人、使用人、機械遊樂設施之經營者新臺幣六萬元以上三十萬元以下罰鍰"
+          },
+          {
+            "art_no": "91",
+            "quote": "處一年以上七年以下有期徒刑，得併科新臺幣一百萬元以上五百萬元以下罰金"
+          },
+          {
+            "art_no": "91",
+            "quote": "處六個月以上五年以下有期徒刑，得併科新臺幣五十萬元以上二百五十萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109"
+      },
+      {
+        "pcode": "A0020058",
+        "law_name": "立法院職權行使法",
+        "category": "法律",
+        "modified_date": "20240624",
+        "legacy_fine_count": 2,
+        "ntd_fine_count": 3,
+        "legacy_examples": [
+          {
+            "art_no": "25",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處被質詢人二萬元以上二十萬元以下罰鍰"
+          },
+          {
+            "art_no": "59-5",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處新臺幣一萬以上十萬元以下之罰鍰"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "30-1",
+            "quote": "得處新臺幣二萬元以上二十萬元以下之罰鍰"
+          },
+          {
+            "art_no": "48",
+            "quote": "處新臺幣一萬元以上十萬元以下之罰鍰"
+          },
+          {
+            "art_no": "59-5",
+            "quote": "處新臺幣二萬元以上二十萬元以下之罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0020058"
+      },
+      {
+        "pcode": "D0060009",
+        "law_name": "平均地權條例",
+        "category": "法律",
+        "modified_date": "20230208",
+        "legacy_fine_count": 2,
+        "ntd_fine_count": 11,
+        "legacy_examples": [
+          {
+            "art_no": "83",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處三年以下有期徒刑，並得併科七千元以下罰金"
+          },
+          {
+            "art_no": "83-1",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處三年以下有期徒刑、拘役或科或併科五千元以下罰金"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "81-2",
+            "quote": "處新臺幣三萬元以上十五萬元以下罰鍰"
+          },
+          {
+            "art_no": "81-2",
+            "quote": "處罰二次仍未改正者，按次處新臺幣三十萬元以上一百萬元以下罰鍰"
+          },
+          {
+            "art_no": "81-2",
+            "quote": "處新臺幣三萬元以上十五萬元以下罰鍰"
+          },
+          {
+            "art_no": "81-2",
+            "quote": "處罰二次仍未改正者，按次處新臺幣三十萬元以上一百萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060009"
+      },
+      {
+        "pcode": "D0070058",
+        "law_name": "下水道法",
+        "category": "法律",
+        "modified_date": "20180523",
+        "legacy_fine_count": 1,
+        "ntd_fine_count": 1,
+        "legacy_examples": [
+          {
+            "art_no": "31",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處六月以上五年以下有期徒刑，得併科五千元以上五萬元以下罰金"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "32",
+            "quote": "處新臺幣一萬元以上十萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070058"
+      },
+      {
+        "pcode": "K0030001",
+        "law_name": "鐵路法",
+        "category": "法律",
+        "modified_date": "20260114",
+        "legacy_fine_count": 1,
+        "ntd_fine_count": 22,
+        "legacy_examples": [
+          {
+            "art_no": "69",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一千元以上五千元以下罰鍰"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "65",
+            "quote": "處五年以下有期徒刑或科或併科新臺幣三百萬元以下罰金"
+          },
+          {
+            "art_no": "66",
+            "quote": "處新臺幣一百萬元以上五百萬元以下罰鍰"
+          },
+          {
+            "art_no": "66-1",
+            "quote": "處新臺幣六十萬元以上三百萬元以下罰鍰"
+          },
+          {
+            "art_no": "67",
+            "quote": "處新臺幣三十萬元以上一百五十萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030001"
+      },
+      {
+        "pcode": "M0060027",
+        "law_name": "動物保護法",
+        "category": "法律",
+        "modified_date": "20210519",
+        "legacy_fine_count": 1,
+        "ntd_fine_count": 11,
+        "legacy_examples": [
+          {
+            "art_no": "27-1",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一年以下有期徒刑、拘役或科或併科三萬元以下罰金"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "25",
+            "quote": "處二年以下有期徒刑或拘役，併科新臺幣二十萬元以上二百萬元以下罰金"
+          },
+          {
+            "art_no": "25-1",
+            "quote": "處一年以上五年以下有期徒刑，併科新臺幣五十萬元以上五百萬元以下罰金"
+          },
+          {
+            "art_no": "25-2",
+            "quote": "處新臺幣十萬元以上三百萬元以下罰鍰"
+          },
+          {
+            "art_no": "26",
+            "quote": "處新臺幣五萬元以上二十五萬元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0060027"
+      },
+      {
+        "pcode": "N0050001",
+        "law_name": "勞工保險條例",
+        "category": "法律",
+        "modified_date": "20260121",
+        "legacy_fine_count": 1,
+        "ntd_fine_count": 1,
+        "legacy_examples": [
+          {
+            "art_no": "71",
+            "currency": "未載明幣別(依折算條例屬銀元)",
+            "quote": "處一百元以上、五百元以下罰鍰"
+          }
+        ],
+        "ntd_examples": [
+          {
+            "art_no": "72",
+            "quote": "處新臺幣六千元以上一萬八千元以下罰鍰"
+          }
+        ],
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001"
+      }
+    ],
+    "tiny_fines": [
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "一、槍枝與執照不置同一住所者，處一百元以下罰鍰。\r 二、冒著軍服或警服而持用槍枝者，處",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "限期已滿，未依規定申請換領者，處一百元以下罰鍰。\r 八、槍枝持有人死亡時，繼續使用人未",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "人未於三個月內依法請領執照者，處一百元以下罰鍰。\r 九、槍枝持有人之住所遷移時，未在一",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "地警察機關辦理遷出、入手續者，處一百元以下罰鍰。\r 十、無故拒絕或逃避檢查者，處六百元",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "槍枝損壞不敘明原因陳報查核者，處一百元以下罰鍰。\r 十四、自衛槍枝、彈藥借與他人使用，",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "交居住地警察機關代為保管；違者處一百元以下罰鍰，並將其槍枝、彈藥強制保管。\r 十七、戒",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "18",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "，應隨時報告該管警察機關，違者處一百元以下罰鍰。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "H0070002",
+        "law_name": "強迫入學條例",
+        "category": "法律",
+        "art_no": "9",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "遵行者，由鄉（鎮、市、區）公所處一百元以下罰鍰，並限期入學、復學；如未遵限入學、復學，",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070002"
+      },
+      {
+        "pcode": "J0110055",
+        "law_name": "自來水法",
+        "category": "法律",
+        "art_no": "108",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "禁止其從事承裝自來水管工作外，處一百元以下罰鍰。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110055"
+      },
+      {
+        "pcode": "N0050001",
+        "law_name": "勞工保險條例",
+        "category": "法律",
+        "art_no": "71",
+        "min_val": null,
+        "max_val": 100,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "勞工保險及辦理勞工保險手續者，處一百元以上、五百元以下罰鍰。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 200,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "明作廢，並依法申請補領新照者，處二百元以下罰鍰。\r 五、塗改槍枝執照者，處四百元以下罰",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "J0110055",
+        "law_name": "自來水法",
+        "category": "法律",
+        "art_no": "107",
+        "min_val": null,
+        "max_val": 300,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "二款之規定，處以停業處分者，並處三百元以下罰鍰。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110055"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 400,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "罰鍰。\r 五、塗改槍枝執照者，處四百元以下罰鍰。\r 六、矇報或頂替致槍枝與執照不符者，",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 400,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "矇報或頂替致槍枝與執照不符者，處四百元以下罰鍰。\r 七、執照限期已滿，未依規定申請換領",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "D0080037",
+        "law_name": "自衛槍枝管理條例",
+        "category": "法律",
+        "art_no": "17",
+        "min_val": null,
+        "max_val": 400,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "增、耗，未敘明原因陳報查核者，處四百元以下罰鍰，並沒入其所增彈藥。\r 十三、自衛槍枝損",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080037"
+      },
+      {
+        "pcode": "J0110055",
+        "law_name": "自來水法",
+        "category": "法律",
+        "art_no": "106",
+        "min_val": null,
+        "max_val": 500,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "自來水事業有左列情形之一者，處五百元以下罰鍰：\r 一、違反第二十七條第二項之規定者。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110055"
+      },
+      {
+        "pcode": "J0110055",
+        "law_name": "自來水法",
+        "category": "法律",
+        "art_no": "107",
+        "min_val": null,
+        "max_val": 500,
+        "currency": "銀元(未載明幣別)",
+        "penalty_kind": "罰鍰",
+        "quote": "可者，除由主管機關勒令停業外，處五百元以下罰鍰。\r 自來水管承裝商經依第九十三條之二第",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110055"
+      }
+    ]
+  },
+  "thresholds": {
+    "stats": {
+      "threshold_gaps_total": 30,
+      "threshold_gaps_statutes": 6,
+      "threshold_overlaps_total": 43,
+      "threshold_overlaps_statutes": 1,
+      "self_contradictory_bounds_total": 113,
+      "self_contradictory_bounds_statutes": 27
+    },
+    "threshold_gaps": [
+      {
+        "pcode": "B0010010",
+        "law_name": "公證法",
+        "category": "法律",
+        "art_no": "109",
+        "value": 10000000,
+        "unit": "元",
+        "lt_quote": "一千萬元部分，每一千萬元加收二千元；不滿一千萬元者，按一千萬元計算。\r 八、逾五千萬元者，其",
+        "gt_quote": "百萬元至一千萬元者，六千元。\r 七、逾一千萬元至五千萬元者，其超過一千萬元部分，每一千萬元",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010010"
+      },
+      {
+        "pcode": "C0010011",
+        "law_name": "少年事件處理法",
+        "category": "法律",
+        "art_no": "55",
+        "value": 6,
+        "unit": "月",
+        "lt_quote": "入感化處所施以感化教育，其所餘之期間不滿六月者，應執行至六月。",
+        "gt_quote": "保護管束之執行，已逾六月，著有成效，認無繼續之必要者，或因事實上原因",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0010011"
+      },
+      {
+        "pcode": "F0040020",
+        "law_name": "陸海空軍軍官士官服役條例",
+        "category": "法律",
+        "art_no": "47",
+        "value": 20,
+        "unit": "年",
+        "lt_quote": "士官在退撫新制施行前，已有之現役年資未滿二十年，於退撫新制施行後退伍除役，其前後服現役年資",
+        "gt_quote": "個基數，至二十年止；其前後服現役年資超過二十年者，每滿一年，減發零點五個基數，至滿二十六年",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040020"
+      },
+      {
+        "pcode": "G0340003",
+        "law_name": "所得稅法",
+        "category": "法律",
+        "art_no": "14",
+        "value": 300000,
+        "unit": "元",
+        "lt_quote": "超過十五萬元乘以退職服務年資之金額，未達三十萬元乘以退職服務年資之金額部分，以其半數為所得額",
+        "gt_quote": "額部分，以其半數為所得額。\r （三）超過三十萬元乘以退職服務年資之金額部分，全數為所得額。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003"
+      },
+      {
+        "pcode": "J0070009",
+        "law_name": "專利審查官資格條例",
+        "category": "法律",
+        "art_no": "6",
+        "value": 3,
+        "unit": "年",
+        "lt_quote": "畢業，具相關系所碩士以上學位者，年資未滿三年之部分，得採計為擔任專利助理審查官之年資；年",
+        "gt_quote": "採計為擔任專利助理審查官之年資；年資超過三年之部分，得採計為擔任專利審查官之年資。\r 二",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070009"
+      },
+      {
+        "pcode": "J0070009",
+        "law_name": "專利審查官資格條例",
+        "category": "法律",
+        "art_no": "6",
+        "value": 5,
+        "unit": "年",
+        "lt_quote": "國外專科以上學校相關系科畢業者，年資未滿五年之部分，得採計為擔任專利助理審查官之年資；年",
+        "gt_quote": "採計為擔任專利助理審查官之年資；年資超過五年之部分，得採計為擔任專利審查官之年資。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070009"
+      },
+      {
+        "pcode": "A0030351",
+        "law_name": "智慧財產民事事件律師酬金列為訴訟或程序費用之支給標準",
+        "category": "命令",
+        "art_no": "4",
+        "value": 1000000000,
+        "unit": "元",
+        "lt_quote": "增加十億元，加計二十萬元，其畸零之數不滿十億元者，以十億元計算，加計後之最高額以五百萬元為",
+        "gt_quote": "；逾五億元至十億元者，一百三十萬元；逾十億元至二十億元者，一百六十萬元；逾二十億元者，每",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030351"
+      },
+      {
+        "pcode": "B0010078",
+        "law_name": "商業事件律師酬金列為訴訟或程序費用之支給標準",
+        "category": "命令",
+        "art_no": "4",
+        "value": 1000000000,
+        "unit": "元",
+        "lt_quote": "增加十億元，加計二十萬元，其畸零之數不滿十億元者，以十億元計算，加計後之最高額以五百萬元為",
+        "gt_quote": "；逾五億元至十億元者，一百三十萬元；逾十億元至二十億元者，一百六十萬元；逾二十億元者，每",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010078"
+      },
+      {
+        "pcode": "D0070003",
+        "law_name": "都市計畫公共設施保留地臨時建築使用辦法",
+        "category": "命令",
+        "art_no": "6",
+        "value": 20,
+        "unit": "公尺",
+        "lt_quote": "者為二公尺。\r 二、長度在十公尺以上未滿二十公尺者為三公尺。\r 三、長度逾二十公尺者為五公尺",
+        "gt_quote": "未滿二十公尺者為三公尺。\r 三、長度逾二十公尺者為五公尺。\r 前項自設通路，應以都市計畫道",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070003"
+      },
+      {
+        "pcode": "D0070115",
+        "law_name": "建築技術規則建築設計施工編",
+        "category": "命令",
+        "art_no": "121",
+        "value": 200,
+        "unit": "平方公尺",
+        "lt_quote": "以上。\r （二）觀眾席樓地板合計面積未達二○○平方公尺者，應為十五公尺以上，超過二○○平方公尺未達",
+        "gt_quote": "二○○平方公尺者，應為十五公尺以上，超過二○○平方公尺未達六○○平方公尺每十平方公尺或其零數應增加",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "pcode": "D0070115",
+        "law_name": "建築技術規則建築設計施工編",
+        "category": "命令",
+        "art_no": "121",
+        "value": 600,
+        "unit": "平方公尺",
+        "lt_quote": "應為十五公尺以上，超過二○○平方公尺未達六○○平方公尺每十平方公尺或其零數應增加三十四公分，超過六",
+        "gt_quote": "十平方公尺或其零數應增加三十四公分，超過六○○平方公尺部份每十平方公尺或其零數應增加十七公分。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "pcode": "D0070206",
+        "law_name": "修繕住宅貸款利息及簡易修繕住宅費用補貼辦法",
+        "category": "命令",
+        "art_no": "5",
+        "value": 10,
+        "unit": "年",
+        "lt_quote": "申請並獲獎勵及協助、簡易修繕住宅費用未滿十年者，不得申請修繕住宅貸款利息及簡易修繕住宅費",
+        "gt_quote": "一戶住宅，且該住宅使用執照核發日期已逾十年，並為申請人全部持有、其配偶全部持有，或申請",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070206"
+      },
+      {
+        "pcode": "G0330022",
+        "law_name": "菸酒稅稽徵規則",
+        "category": "命令",
+        "art_no": "11",
+        "value": 1,
+        "unit": "公斤",
+        "lt_quote": "每千支重量如逾一公斤應以公斤計算，如未達一公斤應以千支計算。不足千支或公斤者，按比例課徵。",
+        "gt_quote": "公斤或千支為計稅單位，但每千支重量如逾一公斤應以公斤計算，如未達一公斤應以千支計算。不足",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0330022"
+      },
+      {
+        "pcode": "G0350043",
+        "law_name": "關務人員獎懲辦法",
+        "category": "命令",
+        "art_no": "7",
+        "value": 2,
+        "unit": "日",
+        "lt_quote": "稅等工作。\r 二十六、曠職繼續逾一日未達二日，或一年內累積逾二日未達五日。\r 二十七、辦",
+        "gt_quote": "曠職繼續逾一日未達二日，或一年內累積逾二日未達五日。\r 二十七、辦理資通安全業務，屬資",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350043"
+      },
+      {
+        "pcode": "G0400131",
+        "law_name": "發行人證券商證券交易所會計主管資格條件及專業進修辦法",
+        "category": "命令",
+        "art_no": "4",
+        "value": 3,
+        "unit": "年",
+        "lt_quote": "執行業務期間尚未屆滿，或除名、解職後未滿三年。\r 七、無行為能力、限制行為能力或受輔助宣",
+        "gt_quote": "告確定。但執行完畢、緩刑期滿或赦免後逾三年者，不在此限。\r 三、曾犯詐欺、背信、侵占、",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400131"
+      },
+      {
+        "pcode": "H0060006",
+        "law_name": "私立高級中等以下外國僑民學校及附設幼兒園設立及管理辦法",
+        "category": "命令",
+        "art_no": "10",
+        "value": 1260,
+        "unit": "人",
+        "lt_quote": "。\r 四、學生總人數為八百四十人以上未達一千二百六十人者，設校基金為新臺幣二千五百萬元。\r 五、學",
+        "gt_quote": "臺幣二千五百萬元。\r 五、學生總人數逾一千二百六十人者，設校基金為新臺幣三千萬元。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0060006"
+      },
+      {
+        "pcode": "H0060006",
+        "law_name": "私立高級中等以下外國僑民學校及附設幼兒園設立及管理辦法",
+        "category": "命令",
+        "art_no": "9",
+        "value": 1260,
+        "unit": "人",
+        "lt_quote": "。\r 四、學生總人數為八百四十人以上未達一千二百六十人者，其校地可開發使用面積至少應有一公頃五千平",
+        "gt_quote": "公頃五千平方公尺。\r 五、學生總人數逾一千二百六十人者，其校地可開發使用面積至少應有二公頃，每增",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0060006"
+      },
+      {
+        "pcode": "H0150058",
+        "law_name": "公立學校教職員個人專戶制退休資遣撫卹條例施行細則",
+        "category": "命令",
+        "art_no": "49",
+        "value": 10,
+        "unit": "年",
+        "lt_quote": "給標準，依下列規定辦理：\r 一、任職未滿十年加給撫卹金基數者，其年資應與曾領取本條例第五",
+        "gt_quote": "七十四條所定退離給與之年資合併計算，逾十年者，不再發給。\r 二、撫卹金基數內涵之計算，",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150058"
+      },
+      {
+        "pcode": "K0020010",
+        "law_name": "交通事業人員撫卹規則",
+        "category": "命令",
+        "art_no": "4",
+        "value": 10,
+        "unit": "年",
+        "lt_quote": "交通事業人員領受每月退休金未滿十年因傷病以致死亡者，給予遺族每月撫卹金，其數額",
+        "gt_quote": "如其遺族無合法領受權或領受每月退休金逾十年死亡者，給予遺族相當六個月撫卹金額之一次殮葬",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0020010"
+      },
+      {
+        "pcode": "K0090041",
+        "law_name": "航空器飛航作業管理規則",
+        "category": "命令",
+        "art_no": "37",
+        "value": 48,
+        "unit": "小時",
+        "lt_quote": "八小時停留者，於執勤完畢返回基地後至少於四十八小時內，航空器使用人不得再派遣任何飛航任務。但再",
+        "gt_quote": "之時間差如於六小時以上，且在不同時區超過四十八小時停留者，於執勤完畢返回基地後至少於四十八小時",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090041"
+      },
+      {
+        "pcode": "K0090041",
+        "law_name": "航空器飛航作業管理規則",
+        "category": "命令",
+        "art_no": "37-1",
+        "value": 48,
+        "unit": "小時",
+        "lt_quote": "八小時停留者，於執勤完畢返回基地後至少於四十八小時內，航空器使用人不得再派遣任何飛航任務。但再",
+        "gt_quote": "之時間差如為六小時以上，且在不同時區超過四十八小時停留者，於執勤完畢返回基地後至少於四十八小時",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090041"
+      },
+      {
+        "pcode": "L0050011",
+        "law_name": "指定徵用設立檢疫隔離場所及徵調相關人員作業程序與補償辦法",
+        "category": "命令",
+        "art_no": "7",
+        "value": 15,
+        "unit": "日",
+        "lt_quote": "場所之房地租金加計二成補償。徵用期間未滿十五日者，其補償費以十五日計算；逾十五日未達三十日",
+        "gt_quote": "未滿十五日者，其補償費以十五日計算；逾十五日未達三十日者，其補償費以三十日計算。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0050011"
+      },
+      {
+        "pcode": "L0050022",
+        "law_name": "傳染病防治財物徵用徵調作業程序及補償辦法",
+        "category": "命令",
+        "art_no": "6",
+        "value": 15,
+        "unit": "日",
+        "lt_quote": "加計二成計算。\r 前項財物之徵用期間未滿十五日者；其補償費以十五日計算，逾十五日未達三十日",
+        "gt_quote": "未滿十五日者；其補償費以十五日計算，逾十五日未達三十日者，其補償費以三十日計算。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0050022"
+      },
+      {
+        "pcode": "M0040042",
+        "law_name": "森林遊樂區環境美化清潔維護費及遊樂設施使用費收費標準",
+        "category": "命令",
+        "art_no": "2",
+        "value": 100,
+        "unit": "公頃",
+        "lt_quote": "元。\r 二、育樂設施區面積逾三十公頃未達一百公頃或每年遊客人數逾十萬人次未達三十萬人次者：每",
+        "gt_quote": "收費基準如下：\r 一、育樂設施區面積逾一百公頃或每年遊客人數逾三十萬人次者：每人新臺幣一百",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0040042"
+      },
+      {
+        "pcode": "M0040042",
+        "law_name": "森林遊樂區環境美化清潔維護費及遊樂設施使用費收費標準",
+        "category": "命令",
+        "art_no": "2",
+        "value": 300000,
+        "unit": "人",
+        "lt_quote": "未達一百公頃或每年遊客人數逾十萬人次未達三十萬人次者：每人新臺幣一百元至二百元。\r 三、育樂",
+        "gt_quote": "樂設施區面積逾一百公頃或每年遊客人數逾三十萬人次者：每人新臺幣一百五十元至三百元。\r 二、",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0040042"
+      },
+      {
+        "pcode": "M0050041",
+        "law_name": "投資經營非我國籍漁船許可辦法",
+        "category": "命令",
+        "art_no": "2",
+        "value": 2,
+        "unit": "年",
+        "lt_quote": "未期滿，或執行完畢、緩刑期滿或赦免後未滿二年。\r 五、犯本條例、遠洋漁業條例或漁業法所定",
+        "gt_quote": "口販運情事，經國際組織或外國政府通報逾二年。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050041"
+      },
+      {
+        "pcode": "M0110024",
+        "law_name": "山坡地土地可利用限度分類標準",
+        "category": "命令",
+        "art_no": "3",
+        "value": 30,
+        "unit": "公分",
+        "lt_quote": "分級如下：\r （一）輕微：沖蝕溝寬度未滿三十公分且深度未滿十五公分之土地。\r （二）中等：地",
+        "gt_quote": "三）嚴重：沖蝕溝寬度逾一百公分且深度逾三十公分之土地，呈U型、V型或UV複合型，仍得以植生",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0110024"
+      },
+      {
+        "pcode": "N0090046",
+        "law_name": "青年跨域就業促進補助實施辦法",
+        "category": "命令",
+        "art_no": "11",
+        "value": 20,
+        "unit": "日",
+        "lt_quote": "二十日而未滿三十日者，以一個月計算，未滿二十日者不予發給補助。",
+        "gt_quote": "助期間一個月以三十日計算，其末月期間逾二十日而未滿三十日者，以一個月計算，未滿二十日者不",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090046"
+      },
+      {
+        "pcode": "N0090046",
+        "law_name": "青年跨域就業促進補助實施辦法",
+        "category": "命令",
+        "art_no": "17",
+        "value": 20,
+        "unit": "日",
+        "lt_quote": "二十日而未滿三十日者，以一個月計算，未滿二十日者不予發給補助。",
+        "gt_quote": "助期間一個月以三十日計算，其末月期間逾二十日而未滿三十日者，以一個月計算，未滿二十日者不",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090046"
+      },
+      {
+        "pcode": "S0080049",
+        "law_name": "公務人員個人專戶制退休資遣撫卹法施行細則",
+        "category": "命令",
+        "art_no": "51",
+        "value": 10,
+        "unit": "年",
+        "lt_quote": "給標準，依下列規定辦理：\r 一、任職未滿十年加給撫卹金基數者，其年資應與曾領取本法第五條",
+        "gt_quote": "七十四條所定退離給與之年資合併計算，逾十年者，不再發給。\r 二、撫卹金基數內涵之計算，",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0080049"
+      }
+    ],
+    "threshold_overlaps": [
+      {
+        "pcode": "J0080001",
+        "law_name": "公司法",
+        "category": "法律",
+        "art_no": "289",
+        "value": 10,
+        "unit": "日",
+        "le_line": "二、所申報之債權及股東權之審查期日及場所，其期間應在前款申報期間屆滿後十日以內。",
+        "ge_line": "一、債權及股東權之申報期日及場所，其期間應在裁定之日起十日以上，三十日以下。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001"
+      },
+      {
+        "pcode": "D0070061",
+        "law_name": "工程受益費徵收條例施行細則",
+        "category": "命令",
+        "art_no": "18",
+        "value": 40,
+        "unit": "公尺",
+        "le_line": "三、市區道路改善工程，其受益範圍為沿道路境界線，自該線起垂直深入四十公尺以內所包括之地區。",
+        "ge_line": "二、市區道路新築及拓寬工程，其受益範圍，在路寬四十公尺以下者，為沿道路境界線，自該線起垂直深入至等於該道路寬度五倍以內所包括之地區，其路寬在四十公尺以上者，仍以路寬四十公尺之標準計算其受益地區。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070061"
+      },
+      {
+        "pcode": "D0070115",
+        "law_name": "建築技術規則建築設計施工編",
+        "category": "命令",
+        "art_no": "122",
+        "value": 200,
+        "unit": "平方公尺",
+        "le_line": "（一）觀眾席樓地板面積合計在二○○平方公尺以下者，自建築線退縮一‧五公尺以上。",
+        "ge_line": "（二）觀眾席樓地板面積合計超過二○○平方公尺以上者，除應自建築線起退縮一‧五公尺外，並按超過部份每十平方公尺或其零數，增加二‧五公分。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "pcode": "D0070115",
+        "law_name": "建築技術規則建築設計施工編",
+        "category": "命令",
+        "art_no": "4-1",
+        "value": 90,
+        "unit": "公分",
+        "le_line": "二、建築物地下層突出基地地面之窗戶及開口，其位於自基地地面起算九十公分以下部分，應設置防水閘門（板）。",
+        "ge_line": "一、建築物地下層及地下層停車空間於地面層開向屋外之出入口及汽車坡道出入口，應設置高度自基地地面起算九十公分以上之防水閘門（板）。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "pcode": "D0070115",
+        "law_name": "建築技術規則建築設計施工編",
+        "category": "命令",
+        "art_no": "96",
+        "value": 5,
+        "unit": "層",
+        "le_line": "一、通達三層以上，五層以下之各樓層，直通樓梯應至少有一座為安全梯。",
+        "ge_line": "三、通達供本編第九十九條使用之樓層者，應為安全梯，其中至少一座應為戶外安全梯或特別安全梯。但該樓層位於五層以上者，通達該樓層之直通樓梯均應為戶外安全梯或特別安全梯，並均應通達屋頂避難平臺。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "pcode": "D0070117",
+        "law_name": "建築技術規則建築設備編",
+        "category": "命令",
+        "art_no": "25",
+        "value": 1,
+        "unit": "公尺",
+        "le_line": "二、距離避雷導線在一公尺以內之金屬落水管、鐵樓梯、自來水管等應用十四平方公厘以上之銅線予以接地。",
+        "ge_line": "一、避雷導線須與電力線、電話線、燃氣設備之供氣管路離開一公尺以上。但避雷導線與電力線、電話線、燃氣設備之供氣管路間有靜電隔離者，不在此限。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      },
+      {
+        "pcode": "D0070117",
+        "law_name": "建築技術規則建築設備編",
+        "category": "命令",
+        "art_no": "80-2",
+        "value": 260,
+        "unit": "度",
+        "le_line": "二、當排氣溫度未達攝氏二百六十度時，防火間距取排氣筒直徑之二分之一或以厚度二公分以上非金屬不燃材料包覆。但密閉式燃燒器具之供排氣筒或供排氣管之排氣溫度在攝氏二百六十度以下時，不在此限。",
+        "ge_line": "一、當排氣溫度達攝氏二百六十度以上時，防火間距取十五公分以上或以厚度十公分以上非金屬不燃材料包覆。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070117"
+      },
+      {
+        "pcode": "D0120025",
+        "law_name": "公共危險物品及可燃性高壓氣體製造儲存處理場所設置標準暨安全管理辦法",
+        "category": "命令",
+        "art_no": "28",
+        "value": 30,
+        "unit": "公分",
+        "le_line": "（一）構架屋頂面之木構材，其跨度應在三十公分以下。",
+        "ge_line": "四、儲存倉庫外壁應為厚度二十公分以上之鋼筋或鋼骨混凝土構造，或厚度三十公分以上之鋼筋或鋼骨補強空心磚構造。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120025"
+      },
+      {
+        "pcode": "D0120029",
+        "law_name": "各類場所消防安全設備設置標準",
+        "category": "命令",
+        "art_no": "180",
+        "value": 5,
+        "unit": "公尺",
+        "le_line": "一、出水口設於地下建築物各層或建築物第三層以上各層樓梯間或緊急升降機間等（含該處五公尺以內之處所）消防人員易於施行救火之位置，且各層任一點至出水口之水平距離在五十公尺以下。",
+        "ge_line": "二、出水口為雙口形，接裝口徑六十三毫米快速接頭，距樓地板面之高度在零點五公尺以上一點五公尺以下，並設於厚度在一點六毫米以上之鋼板或同等性能以上之不燃材料製箱內，其箱面短邊在四十公分以上，長邊在五十公分以上，並標明出水口字",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      },
+      {
+        "pcode": "D0120029",
+        "law_name": "各類場所消防安全設備設置標準",
+        "category": "命令",
+        "art_no": "215",
+        "value": 30,
+        "unit": "公尺",
+        "le_line": "一、室外儲槽之幫浦設備等設於岸壁、碼頭或其他類似之地區時，泡沫射水槍應能防護該場所位於海面上前端之水平距離十五公尺以內之海面，而距離注入口及其附屬之公共危險物品處理設備各部分之水平距離在三十公尺以內，其設置個數在二具以上",
+        "ge_line": "三、泡沫射水槍同時放射時，射水槍泡沫放射量為每分鐘一千九百公升以上，且其有效水平放射距離在三十公尺以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      },
+      {
+        "pcode": "D0120029",
+        "law_name": "各類場所消防安全設備設置標準",
+        "category": "命令",
+        "art_no": "46",
+        "value": 3,
+        "unit": "公尺",
+        "le_line": "（一）一般反應型撒水頭（第二種感度），各層任一點至撒水頭之水平距離在二點一公尺以下。但防火構造建築物，其水平距離，得增加為二點三公尺以下。",
+        "ge_line": "四、第十二條第一款第三目、第六目、第二款第七目、第五款第一目等場所之住宿居室、病房及其他類似處所，得採用小區劃型撒水頭（以第一種感度為限），任一點至撒水頭之水平距離在二點六公尺以下，撒水頭間距在三公尺以上，且任一撒水頭之",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      },
+      {
+        "pcode": "D0120029",
+        "law_name": "各類場所消防安全設備設置標準",
+        "category": "命令",
+        "art_no": "47",
+        "value": 30,
+        "unit": "公分",
+        "le_line": "二、防護板與迴水板之距離，在三十公分以下。",
+        "ge_line": "一、防護板應使用金屬材料，且直徑在三十公分以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120029"
+      },
+      {
+        "pcode": "D0120046",
+        "law_name": "住宅用火災警報器設置辦法",
+        "category": "命令",
+        "art_no": "4",
+        "value": 60,
+        "unit": "公分",
+        "le_line": "（一）警報器下端距離天花板或樓板六十公分以內。",
+        "ge_line": "（二）裝設於距離牆面或樑六十公分以上之位置。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046"
+      },
+      {
+        "pcode": "F0030017",
+        "law_name": "國軍軍官士官請假規則",
+        "category": "命令",
+        "art_no": "5",
+        "value": 5,
+        "unit": "日",
+        "le_line": "三、軍官、士官完成三個月以上基地訓練後，核給五日以內之榮譽假，八週以上未滿三個月者，核給三日以內之榮譽假。",
+        "ge_line": "五、軍官、士官經五日以上之演訓，核給三日以內之榮譽假。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030017"
+      },
+      {
+        "pcode": "F0040011",
+        "law_name": "常備兵補充兵服役規則",
+        "category": "命令",
+        "art_no": "35",
+        "value": 5,
+        "unit": "日",
+        "le_line": "（四）完成三個月以上基地訓練後，核給五日以內之榮譽假；八週以上未滿三個月者，核給三日以內之榮譽假。",
+        "ge_line": "（六）經五日以上之演訓，核給三日以內之榮譽假。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0040011"
+      },
+      {
+        "pcode": "G0390051",
+        "law_name": "保險業資本適足性管理辦法",
+        "category": "命令",
+        "art_no": "2",
+        "value": 10,
+        "unit": "年",
+        "le_line": "四、發行期限不低於五年且在十年以內之可轉換公司債。",
+        "ge_line": "三、發行期限十年以上之累積次順位債券。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390051"
+      },
+      {
+        "pcode": "J0100023",
+        "law_name": "商品檢驗規費收費辦法",
+        "category": "命令",
+        "art_no": "26",
+        "value": 10000,
+        "unit": "元",
+        "le_line": "一、美金一萬元以下者，費率千分之三。",
+        "ge_line": "二、超過美金一萬元以上至十萬元者，超過部分，費率千分之一。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0100023"
+      },
+      {
+        "pcode": "J0110059",
+        "law_name": "自來水管承裝商管理辦法",
+        "category": "命令",
+        "art_no": "4",
+        "value": 500000,
+        "unit": "元",
+        "le_line": "三、丙等：資本額新臺幣五十萬元以上，聘僱有專任技工一人以上者，得承辦新臺幣五十萬元以下之自來水用戶用水設備工程。",
+        "ge_line": "二、乙等：資本額新臺幣五十萬元以上，聘僱有專任技工二人以上者，得承辦新臺幣一百萬元以下之自來水用戶用水設備工程。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110059"
+      },
+      {
+        "pcode": "J0110059",
+        "law_name": "自來水管承裝商管理辦法",
+        "category": "命令",
+        "art_no": "4",
+        "value": 1000000,
+        "unit": "元",
+        "le_line": "二、乙等：資本額新臺幣五十萬元以上，聘僱有專任技工二人以上者，得承辦新臺幣一百萬元以下之自來水用戶用水設備工程。",
+        "ge_line": "一、甲等：資本額新臺幣一百萬元以上，聘僱有專任技術員一人及專任技工三人以上者，得承辦第二條所列之各項工程。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110059"
+      },
+      {
+        "pcode": "J0150020",
+        "law_name": "多層次傳銷保護機構設立及管理辦法",
+        "category": "命令",
+        "art_no": "21",
+        "value": 5000000,
+        "unit": "元",
+        "le_line": "10.新報備及營業額五百萬元以下者：一萬元。",
+        "ge_line": "9.營業額五百萬元以上未達五千萬元者：二萬元。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150020"
+      },
+      {
+        "pcode": "J0150021",
+        "law_name": "事業提供贈品贈獎額度辦法",
+        "category": "命令",
+        "art_no": "4",
+        "value": 100,
+        "unit": "元",
+        "le_line": "二、商品或服務價值在新臺幣一百元以下者，為新臺幣五十元。",
+        "ge_line": "一、商品或服務價值在新臺幣一百元以上者，為商品或服務價值之二分之一。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0150021"
+      },
+      {
+        "pcode": "K0030009",
+        "law_name": "鐵路立體交叉及平交道防護設施設置標準與費用分擔規則",
+        "category": "命令",
+        "art_no": "7",
+        "value": 18,
+        "unit": "公尺",
+        "le_line": "五、道路寬度在十八公尺以下，可興建供慢車或小型車通行之地下道者。",
+        "ge_line": "四、都市計畫道路寬度在十八公尺以上者。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030009"
+      },
+      {
+        "pcode": "K0040016",
+        "law_name": "促進道路交通安全獎勵辦法",
+        "category": "命令",
+        "art_no": "3",
+        "value": 3,
+        "unit": "年",
+        "le_line": "（二）在最近三年以內駕駛車輛無違規及肇事紀錄者。",
+        "ge_line": "（一）在同一服務單位實際連續擔任汽車駕駛人達三年以上，或營業小客車駕駛人領有執業登記證在三年以上繼續執業者。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040016"
+      },
+      {
+        "pcode": "K0070036",
+        "law_name": "化學液體船構造與設備規則",
+        "category": "命令",
+        "art_no": "67",
+        "value": 6,
+        "unit": "公尺",
+        "le_line": "2.排風口裝置於距通道六公尺以內，應位於前後通道六公尺以上高處。",
+        "ge_line": "1.位於距露天甲板，或甲板艙櫃通道上之高度為船寬三分之一或六公尺以上之較高處。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070036"
+      },
+      {
+        "pcode": "K0070053",
+        "law_name": "未滿十八歲及女性船員從事危險性或有害性工作認定標準",
+        "category": "命令",
+        "art_no": "4",
+        "value": 30,
+        "unit": "%",
+        "le_line": "二、游離二氧化矽三○％以下之礦物性粉塵、氧化鐵、石墨、碳黑、煤碳等之規定值為二．五（毫克／立方公尺）。",
+        "ge_line": "一、游離二氧化矽三○％以上之礦物性粉塵、滑石、蠟石、鋁、氧化鋁、矽藻土、硫化鐵等之規定值為一（毫克／立方公尺）。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070053"
+      },
+      {
+        "pcode": "M0130018",
+        "law_name": "動物用藥品檢驗標準",
+        "category": "命令",
+        "art_no": "136",
+        "value": 5,
+        "unit": "%",
+        "le_line": "三、防腐劑含量試驗：石碳酸之含有量須為○．五％以下，蟻醛之含有量須為○．五％以下， Thimerosal 之含有量須為○．○一％以下。",
+        "ge_line": "五、力價試驗：將上述接種一劑量兩次之安全試驗小雞，於觀察四週後以四單位抗原測定其HI抗體。結果免疫組須有七五％以上在六四倍以上，對照組須為十倍以下。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130018"
+      },
+      {
+        "pcode": "M0130018",
+        "law_name": "動物用藥品檢驗標準",
+        "category": "命令",
+        "art_no": "162",
+        "value": 2,
+        "unit": "倍",
+        "le_line": "（一）安全試驗選用家兔者，經觀察二週合格後，再補強接種一劑量，試驗兔於接種前及補強接種後二週各採血一次，以二百 TCID50 之 IBR  病毒行血清中和抗體測定，試驗兔補強接種後二週抗體力價幾何平均值須為八倍以上，接種",
+        "ge_line": "（二）安全試驗選用小牛者，經觀察二週合格後，再補強接種一劑量，試驗牛於接種前及補強接種後二週各採血一次，以二百 TCID50 之 IBR  病毒行血清中和抗體測定，試驗牛補強接種後二週抗體力價幾何平均值須為二倍以上，接種",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130018"
+      },
+      {
+        "pcode": "N0050025",
+        "law_name": "就業保險促進就業實施辦法",
+        "category": "命令",
+        "art_no": "29",
+        "value": 30,
+        "unit": "公里",
+        "le_line": "四、就業地點與搬遷後居住處所距離三十公里以內。",
+        "ge_line": "二、就業地點與原日常居住處所距離三十公里以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050025"
+      },
+      {
+        "pcode": "N0050025",
+        "law_name": "就業保險促進就業實施辦法",
+        "category": "命令",
+        "art_no": "32",
+        "value": 30,
+        "unit": "公里",
+        "le_line": "四、就業地點與租屋處所距離三十公里以內。",
+        "ge_line": "二、就業地點與原日常居住處所距離三十公里以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050025"
+      },
+      {
+        "pcode": "N0090046",
+        "law_name": "青年跨域就業促進補助實施辦法",
+        "category": "命令",
+        "art_no": "12",
+        "value": 30,
+        "unit": "公里",
+        "le_line": "三、就業地點與搬遷後居住處所距離三十公里以內。",
+        "ge_line": "一、就業地點與原日常居住處所距離三十公里以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090046"
+      },
+      {
+        "pcode": "N0090046",
+        "law_name": "青年跨域就業促進補助實施辦法",
+        "category": "命令",
+        "art_no": "15",
+        "value": 30,
+        "unit": "公里",
+        "le_line": "三、就業地點與租屋處所距離三十公里以內。",
+        "ge_line": "一、就業地點與原日常居住處所距離三十公里以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090046"
+      },
+      {
+        "pcode": "N0090058",
+        "law_name": "失業中高齡者及高齡者就業促進辦法",
+        "category": "命令",
+        "art_no": "21",
+        "value": 30,
+        "unit": "公里",
+        "le_line": "四、就業地點與搬遷後居住處所距離三十公里以內。",
+        "ge_line": "二、就業地點與原日常居住處所距離三十公里以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090058"
+      },
+      {
+        "pcode": "N0090058",
+        "law_name": "失業中高齡者及高齡者就業促進辦法",
+        "category": "命令",
+        "art_no": "23",
+        "value": 30,
+        "unit": "公里",
+        "le_line": "四、就業地點與租屋處所距離三十公里以內。",
+        "ge_line": "二、就業地點與原日常居住處所距離三十公里以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090058"
+      },
+      {
+        "pcode": "O0020058",
+        "law_name": "營建工程空氣污染防制設施管理辦法",
+        "category": "命令",
+        "art_no": "2",
+        "value": 80,
+        "unit": "公分",
+        "le_line": "四、簡易圍籬：指以金屬、混凝土、塑膠等材料製作，至少離地高度八十公分以內使用非鏤空材料製作之拒馬或紐澤西護欄等實體隔離設施。",
+        "ge_line": "三、半阻隔式圍籬：指離地高度八十公分以上使用網狀鏤空材料，其餘使用非鏤空材料製作之圍籬。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020058"
+      },
+      {
+        "pcode": "O0050005",
+        "law_name": "事業廢棄物貯存清除處理方法及設施標準",
+        "category": "命令",
+        "art_no": "8",
+        "value": 5,
+        "unit": "度",
+        "le_line": "（一）廢棄物產出機構：於攝氏五度以上貯存者，以一日為限；於攝氏五度以下至零度以上冷藏者，以七日為限；於攝氏零度以下冷凍者，以三十日為限。",
+        "ge_line": "（三）處理機構：不得於攝氏五度以上貯存；於攝氏五度以下至零度以上冷藏者，以七日為限；於攝氏零度以下冷凍者，以三十日為限。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0050005"
+      },
+      {
+        "pcode": "O0090012",
+        "law_name": "開發行為應實施環境影響評估細目及範圍認定標準",
+        "category": "命令",
+        "art_no": "10",
+        "value": 1,
+        "unit": "公頃",
+        "le_line": "（二）位於水庫集水區。但屬攔河堰集水區，僅碎解、洗選來自河川之土石，申請開發或累積開發面積一公頃以下，設有廢（污）水處理設施，且放流口經水庫管理機關（構）確認距離水庫蓄水範圍邊界一公里以上，並經當地主管機關同意，不在此限",
+        "ge_line": "（三）位於山坡地、國家風景區或臺灣沿海地區自然環境保護計畫核定公告之一般保護區，申請開發或累積開發面積一公頃以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0090012"
+      },
+      {
+        "pcode": "O0090012",
+        "law_name": "開發行為應實施環境影響評估細目及範圍認定標準",
+        "category": "命令",
+        "art_no": "25",
+        "value": 1,
+        "unit": "公頃",
+        "le_line": "（五）位於自來水水質水量保護區。但申請開發或累積開發面積一公頃以下，經自來水水質水量保護區主管機關及目的事業主管機關同意者，不在此限。",
+        "ge_line": "（七）位於山坡地或臺灣沿海地區自然環境保護計畫核定公告之一般保護區，申請開發或累積開發面積一公頃以上。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0090012"
+      },
+      {
+        "pcode": "O0090012",
+        "law_name": "開發行為應實施環境影響評估細目及範圍認定標準",
+        "category": "命令",
+        "art_no": "29",
+        "value": 50,
+        "unit": "公尺",
+        "le_line": "（四）架空之線路，其線路或鐵塔投影邊界與醫院邊界之直線距離五十公尺以下。",
+        "ge_line": "十一、海上變電站或陸域電壓大於一百六十一千伏之變電所興建或擴建。但屋內型變電所邊界與國民中小學（含編定用地）、醫院邊界之直線距離五十公尺以上者，不在此限。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0090012"
+      },
+      {
+        "pcode": "P0050033",
+        "law_name": "中華民國一百年度電視金鐘獎獎勵辦法",
+        "category": "命令",
+        "art_no": "3",
+        "value": 300,
+        "unit": "分鐘",
+        "le_line": "（二）迷你劇集（電視電影）獎：指播出之電視電影或單元戲劇、迷你影集之各集節目加總後之播出時間長度（包含廣告部分）為三百分鐘以內。",
+        "ge_line": "（一）戲劇節目獎：指播出之各集節目加總後之播出時間長度（包含廣告部分）為三百分鐘以上之連續劇。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=P0050033"
+      },
+      {
+        "pcode": "P0050035",
+        "law_name": "中華民國一百零一年度電視金鐘獎獎勵辦法",
+        "category": "命令",
+        "art_no": "3",
+        "value": 300,
+        "unit": "分鐘",
+        "le_line": "（二）迷你劇集（電視電影）獎：指播出之電視電影或單元戲劇、迷你影集之各集節目加總後之播出時間長度（包含廣告部分）為三百分鐘以內。",
+        "ge_line": "（一）戲劇節目獎：指播出之各集節目加總後之播出時間長度（包含廣告部分）為三百分鐘以上之連續劇。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=P0050035"
+      },
+      {
+        "pcode": "P0050038",
+        "law_name": "中華民國一百零二年度電視金鐘獎獎勵辦法",
+        "category": "命令",
+        "art_no": "3",
+        "value": 300,
+        "unit": "分鐘",
+        "le_line": "（二）迷你劇集（電視電影）獎：指播出之電視電影或單元戲劇、迷你影集之各集節目加總後之播出時間長度（包含廣告部分）為三百分鐘以內。",
+        "ge_line": "（一）戲劇節目獎：指播出之各集節目加總後之播出時間長度（包含廣告部分）為三百分鐘以上之連續劇。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=P0050038"
+      },
+      {
+        "pcode": "T0010006",
+        "law_name": "主計人員獎懲辦法",
+        "category": "命令",
+        "art_no": "8",
+        "value": 5,
+        "unit": "日",
+        "le_line": "三、全年度各月份會計報告，其中連續三個月逾規定期限五日以內送達，或內容有錯誤。",
+        "ge_line": "一、年度概算、預算編製，無故未依規定期限送達，逾五日以上九日以內，或內容有錯誤。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0010006"
+      },
+      {
+        "pcode": "T0010006",
+        "law_name": "主計人員獎懲辦法",
+        "category": "命令",
+        "art_no": "9",
+        "value": 10,
+        "unit": "日",
+        "le_line": "三、全年度各月份會計報告，其中連續六個月逾規定期限五日以內，或連續三個月逾規定期限十日以內，或內容有重大錯誤，或同一錯誤經三次以上通知改進而未改進。",
+        "ge_line": "一、年度概算、預算之編製，無故未依規定期限送達，逾十日以上，或內容有重大錯誤。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0010006"
+      }
+    ],
+    "self_contradictory_bounds": [
+      {
+        "pcode": "A0030159",
+        "law_name": "憲法訴訟法",
+        "category": "法律",
+        "art_no": "30",
+        "phrase": "超過七人以上",
+        "quote": "。\r 依本法第十二條迴避之大法官人數超過七人以上時，未迴避之大法官應全體參與評議，經四分之三同意",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030159"
+      },
+      {
+        "pcode": "D0020040",
+        "law_name": "殯葬管理條例",
+        "category": "法律",
+        "art_no": "54",
+        "phrase": "逾六個月以上",
+        "quote": "或經直轄市、縣（市）主管機關勒令停業逾六個月以上。\r 四、經向直轄市、縣（市）主管機關申請停業期",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0020040"
+      },
+      {
+        "pcode": "D0050091",
+        "law_name": "人民團體法",
+        "category": "法律",
+        "art_no": "28",
+        "phrase": "超過三百人以上",
+        "quote": "人民團體會員（會員代表）人數超過三百人以上者，得劃分地區，依會員（會員代表）人數比例選出代",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050091"
+      },
+      {
+        "pcode": "D0050100",
+        "law_name": "商業團體法",
+        "category": "法律",
+        "art_no": "30",
+        "phrase": "超過三百人以上",
+        "quote": "商業同業公會會員代表人數超過三百人以上時，得就地域之區分，先期分開預備會議；依其會員代",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050100"
+      },
+      {
+        "pcode": "D0050103",
+        "law_name": "工業團體法",
+        "category": "法律",
+        "art_no": "30",
+        "phrase": "超過三百人以上",
+        "quote": "工業同業公會會員代表人數超過三百人以上時，得就地域之區分，先期分開預備會議，依其會員代",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050103"
+      },
+      {
+        "pcode": "D0050108",
+        "law_name": "教育會法",
+        "category": "法律",
+        "art_no": "32",
+        "phrase": "超過三百人以上",
+        "quote": "教育會會員人數超過三百人以上時，理事會得就會員分佈狀況，劃定選區，按會員人數",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050108"
+      },
+      {
+        "pcode": "D0060009",
+        "law_name": "平均地權條例",
+        "category": "法律",
+        "art_no": "40",
+        "phrase": "超過二十年以上",
+        "quote": "近一般正常交易價格。\r 持有土地年限超過二十年以上者，就其土地增值稅超過第一項最低稅率部分減徵百分",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060009"
+      },
+      {
+        "pcode": "D0060009",
+        "law_name": "平均地權條例",
+        "category": "法律",
+        "art_no": "40",
+        "phrase": "超過三十年以上",
+        "quote": "部分減徵百分之二十。\r 持有土地年限超過三十年以上者，就其土地增值稅超過第一項最低稅率部分減徵百分",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060009"
+      },
+      {
+        "pcode": "D0060009",
+        "law_name": "平均地權條例",
+        "category": "法律",
+        "art_no": "40",
+        "phrase": "超過四十年以上",
+        "quote": "部分減徵百分之三十。\r 持有土地年限超過四十年以上者，就其土地增值稅超過第一項最低稅率部分減徵百分",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060009"
+      },
+      {
+        "pcode": "D0070001",
+        "law_name": "都市計畫法",
+        "category": "法律",
+        "art_no": "17",
+        "phrase": "逾二年以上",
+        "quote": "建築使用及變更地形。但主要計畫發布已逾二年以上，而能確定建築線或主要公共設施已照主要計畫興建完",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070001"
+      },
+      {
+        "pcode": "D0080081",
+        "law_name": "保全業法",
+        "category": "法律",
+        "art_no": "10-1",
+        "phrase": "逾六個月以上",
+        "quote": "三、因故意犯前款以外之罪，受有期徒刑逾六個月以上刑之宣告確定，尚未執行或執行未畢或執行完畢未滿一",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080081"
+      },
+      {
+        "pcode": "G0340096",
+        "law_name": "土地稅法",
+        "category": "法律",
+        "art_no": "33",
+        "phrase": "超過二十年以上",
+        "quote": "一項稅率應檢討修正。\r 持有土地年限超過二十年以上者，就其土地增值稅超過第一項最低稅率部分減徵百分",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096"
+      },
+      {
+        "pcode": "G0340096",
+        "law_name": "土地稅法",
+        "category": "法律",
+        "art_no": "33",
+        "phrase": "超過三十年以上",
+        "quote": "部分減徵百分之二十。\r 持有土地年限超過三十年以上者，就其土地增值稅超過第一項最低稅率部分減徵百分",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096"
+      },
+      {
+        "pcode": "G0340096",
+        "law_name": "土地稅法",
+        "category": "法律",
+        "art_no": "33",
+        "phrase": "超過四十年以上",
+        "quote": "部分減徵百分之三十。\r 持有土地年限超過四十年以上者，就其土地增值稅超過第一項最低稅率部分減徵百分",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096"
+      },
+      {
+        "pcode": "G0380058",
+        "law_name": "信用合作社法",
+        "category": "法律",
+        "art_no": "13",
+        "phrase": "超過二百人以上",
+        "quote": "信用合作社社員人數超過二百人以上者，得推選社員代表，並得召開社員代表大會，以行使",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380058"
+      },
+      {
+        "pcode": "K0030001",
+        "law_name": "鐵路法",
+        "category": "法律",
+        "art_no": "59",
+        "phrase": "超過一公里以上",
+        "quote": "金屬遮蔽之通信線路，與鐵路平行之長度超過一公里以上者，應對電力干擾採取適當之防護措施。\r 三、沿鐵",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030001"
+      },
+      {
+        "pcode": "K0070004",
+        "law_name": "船舶法",
+        "category": "法律",
+        "art_no": "11",
+        "phrase": "超過二十年以上",
+        "quote": "十二月十日前建造或自國外輸入，且船齡超過二十年以上航行外海及沿海者，自本法一百零七年十一月六日修正",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070004"
+      },
+      {
+        "pcode": "K0070004",
+        "law_name": "船舶法",
+        "category": "法律",
+        "art_no": "30-1",
+        "phrase": "超過一百五十人以上",
+        "quote": "書：\r 一、總噸位一百以上或乘客定額超過一百五十人以上之客船。\r 二、總噸位五百以上之貨船。\r 三、其",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0070004"
+      },
+      {
+        "pcode": "L0020089",
+        "law_name": "醫事放射師法",
+        "category": "法律",
+        "art_no": "55",
+        "phrase": "超過三百人以上",
+        "quote": "臨時大會。\r 醫事放射師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按會員",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020089"
+      },
+      {
+        "pcode": "L0020090",
+        "law_name": "醫事檢驗師法",
+        "category": "法律",
+        "art_no": "54",
+        "phrase": "超過三百人以上",
+        "quote": "臨時大會。\r 醫事檢驗師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按其會",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020090"
+      },
+      {
+        "pcode": "L0020098",
+        "law_name": "心理師法",
+        "category": "法律",
+        "art_no": "55",
+        "phrase": "超過三百人以上",
+        "quote": "床心理師公會或諮商心理師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按其會",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020098"
+      },
+      {
+        "pcode": "L0020099",
+        "law_name": "呼吸治療師法",
+        "category": "法律",
+        "art_no": "34",
+        "phrase": "超過三百人以上",
+        "quote": "臨時大會。\r 呼吸治療師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按其會",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020099"
+      },
+      {
+        "pcode": "L0020135",
+        "law_name": "語言治療師法",
+        "category": "法律",
+        "art_no": "51",
+        "phrase": "超過三百人以上",
+        "quote": "臨時大會。\r 語言治療師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按會員",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020135"
+      },
+      {
+        "pcode": "L0020149",
+        "law_name": "聽力師法",
+        "category": "法律",
+        "art_no": "51",
+        "phrase": "超過三百人以上",
+        "quote": "召集臨時大會。\r 聽力師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按會員",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020149"
+      },
+      {
+        "pcode": "L0020190",
+        "law_name": "驗光人員法",
+        "category": "法律",
+        "art_no": "34",
+        "phrase": "超過三百人以上",
+        "quote": "召集臨時大會。\r 驗光師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按其會",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020190"
+      },
+      {
+        "pcode": "L0020216",
+        "law_name": "公共衛生師法",
+        "category": "法律",
+        "art_no": "25",
+        "phrase": "超過三百人以上",
+        "quote": "時，得召集臨時大會。\r 公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按其會",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020216"
+      },
+      {
+        "pcode": "L0030066",
+        "law_name": "藥師法",
+        "category": "法律",
+        "art_no": "35",
+        "phrase": "超過三百人以上",
+        "quote": "得召開臨時大會。\r 藥師公會會員人數超過三百人以上時，得依章程之規定就會員分布狀況劃定區域，按其會",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030066"
+      },
+      {
+        "pcode": "A0020099",
+        "law_name": "各級行政法院法官在職訓練及職前訓練辦法",
+        "category": "命令",
+        "art_no": "10",
+        "phrase": "逾一年以上",
+        "quote": "訴訟及懲戒廳辦事之法官，其調辦事期間逾一年以上。\r 二、取得憲法、行政法、租稅法、商標法、專利",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0020099"
+      },
+      {
+        "pcode": "A0020148",
+        "law_name": "情報協助人員補償及救助辦法",
+        "category": "命令",
+        "art_no": "19",
+        "phrase": "逾十年以上",
+        "quote": "；五年至十年者，給予二百二十個基數；逾十年以上者，給予二百四十個基數。但補償金不得低於二千萬元",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0020148"
+      },
+      {
+        "pcode": "A0030180",
+        "law_name": "公證文書簿冊保存及銷燬規則",
+        "category": "命令",
+        "art_no": "8",
+        "phrase": "超過五公分以上",
+        "quote": "卷宗以一案一卷為原則，厚度超過五公分以上者，得分成數宗，無法編訂於卷內之文卷，應另備附件",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030180"
+      },
+      {
+        "pcode": "A0030266",
+        "law_name": "法官進修考察辦法",
+        "category": "命令",
+        "art_no": "21",
+        "phrase": "逾六個月以上",
+        "quote": "先。\r 四、最近五年曾選送進修或考察逾六個月以上：未曾選送者優先；曾選送者，以距選送期滿較遠者優",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030266"
+      },
+      {
+        "pcode": "B0010058",
+        "law_name": "少年及家事法院審理期限規則",
+        "category": "命令",
+        "art_no": "15",
+        "phrase": "逾三個月以上",
+        "quote": "害人成立調解或和解，且約定之履行期間逾三個月以上，經承辦法官敘明理由，報請該管法院院長核可者，得",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010058"
+      },
+      {
+        "pcode": "B0010058",
+        "law_name": "少年及家事法院審理期限規則",
+        "category": "命令",
+        "art_no": "15",
+        "phrase": "逾三個月以上",
+        "quote": "成立前項調解或和解，且約定之履行期間逾三個月以上，經承辦法官敘明理由，報請院長核可者，得視為不遲",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010058"
+      },
+      {
+        "pcode": "D0050093",
+        "law_name": "人民團體選舉罷免辦法",
+        "category": "命令",
+        "art_no": "24",
+        "phrase": "超過三百人以上",
+        "quote": "人民團體會員（會員代表）人數超過三百人以上者，得劃分地區或會員屬性等類別，再依人數比例選出",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050093"
+      },
+      {
+        "pcode": "D0050101",
+        "law_name": "商業團體法施行細則",
+        "category": "命令",
+        "art_no": "40",
+        "phrase": "超過三百人以上",
+        "quote": "業會所屬公司、行號會員之會員代表人數超過三百人以上時，該會得依本法第六十二條規定準用本法第三十條就",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050101"
+      },
+      {
+        "pcode": "D0050168",
+        "law_name": "社會工作師與專科社會工作師證照及甄審審查收費標準",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "逾四十八小時以上",
+        "quote": "四十八小時之課程，收費新臺幣五百元；逾四十八小時以上之課程，以新臺幣五百元為基準，每超過一小時加收新",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0050168"
+      },
+      {
+        "pcode": "D0070012",
+        "law_name": "都市計畫法臺灣省施行細則（89.12.29 訂定）",
+        "category": "命令",
+        "art_no": "18",
+        "phrase": "超過一公頃以上",
+        "quote": "大型展示中心或商務中心：使用土地面積超過一公頃以上，且其區位、面積、設置內容及公共設施，經縣（市）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070012"
+      },
+      {
+        "pcode": "D0070115",
+        "law_name": "建築技術規則建築設計施工編",
+        "category": "命令",
+        "art_no": "122",
+        "phrase": "超過二○○平方公尺以上",
+        "quote": "以上。\r （二）觀眾席樓地板面積合計超過二○○平方公尺以上者，除應自建築線起退縮一‧五公尺外，並按超過部份",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "pcode": "D0070115",
+        "law_name": "建築技術規則建築設計施工編",
+        "category": "命令",
+        "art_no": "42",
+        "phrase": "超過二公尺以上",
+        "quote": "四、採光用窗或開口之外側設有寬度超過二公尺以上之陽臺或外廊（露臺除外），有效採光面積按其採光面",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115"
+      },
+      {
+        "pcode": "D0070146",
+        "law_name": "建築物部分使用執照核發辦法",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "超過八○○○平方公尺以上",
+        "quote": "三十六公尺或十二層樓以上，或建築面積超過八○○○平方公尺以上之建築物，其中任一樓層至基地地面間各層業經施工完",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070146"
+      },
+      {
+        "pcode": "D0080090",
+        "law_name": "道路交通事故處理辦法（92.09.24  訂定）",
+        "category": "命令",
+        "art_no": "4",
+        "phrase": "低於十公里以下",
+        "quote": "十公尺處。\r 五、交通壅塞或行車時速低於十公里以下之路段：於事故地點後方五公尺處。\r 前項各款情形",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080090"
+      },
+      {
+        "pcode": "F0030017",
+        "law_name": "國軍軍官士官請假規則",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "逾六個月以上",
+        "quote": "官在國內外各軍事校班或各大專校院受訓逾六個月以上、疾病休養或住院期間，其次年度慰勞假，按前一在職",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030017"
+      },
+      {
+        "pcode": "F0030017",
+        "law_name": "國軍軍官士官請假規則",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "逾六個月以上",
+        "quote": "官在國內外各軍事校班或各大專校院受訓逾六個月以上及留職停薪者，其派（復）職當年度及次年度慰勞假，",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030017"
+      },
+      {
+        "pcode": "F0030028",
+        "law_name": "陸海空軍軍官士官職務交接規則",
+        "category": "命令",
+        "art_no": "10",
+        "phrase": "超過三十日以上",
+        "quote": "構因組織龐大，業務繁雜，其清理期限需超過三十日以上者，得呈報各司令部或國防部成立清理小組。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030028"
+      },
+      {
+        "pcode": "F0030030",
+        "law_name": "陸海空軍軍官士官任職條例施行細則",
+        "category": "命令",
+        "art_no": "42",
+        "phrase": "逾六個月以上",
+        "quote": "官在國內外各軍事校班或各大專校院受訓逾六個月以上者，除受員額限制等特殊原因外，國內軍事校班入學受",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0030030"
+      },
+      {
+        "pcode": "F0100012",
+        "law_name": "國軍編制內軍用車輛管理及處罰辦法",
+        "category": "命令",
+        "art_no": "6",
+        "phrase": "逾一年以上",
+        "quote": "發相同車種之軍車駕駛執照，停役或退伍逾一年以上者，須經考試及格始准發照。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=F0100012"
+      },
+      {
+        "pcode": "G0310084",
+        "law_name": "財政部所屬生產事業機構人員退休撫卹及資遣辦法",
+        "category": "命令",
+        "art_no": "19",
+        "phrase": "逾一個月以上",
+        "quote": "再任日數不足一個月者，以一個月計算；逾一個月以上者，畸零日數不計，並繳回原服務機構或本部。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0310084"
+      },
+      {
+        "pcode": "G0310085",
+        "law_name": "金融監督管理委員會所屬中央存款保險股份有限公司事業人員退休撫卹及資遣辦法",
+        "category": "命令",
+        "art_no": "32",
+        "phrase": "逾一個月以上",
+        "quote": "再任日數不足一個月者，以一個月計算；逾一個月以上者，畸零日數不計，並繳回存保公司或本會。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0310085"
+      },
+      {
+        "pcode": "G0350073",
+        "law_name": "業者使用自備封條許可及管理辦法",
+        "category": "命令",
+        "art_no": "14",
+        "phrase": "超過三百六十度以上",
+        "quote": "工具時，以相反方向旋轉或扭轉角度不得超過三百六十度以上。封條如遭工具強行旋轉或扭轉，致其鎖桿及鎖座與扣",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350073"
+      },
+      {
+        "pcode": "G0380055",
+        "law_name": "信用卡業務機構管理辦法",
+        "category": "命令",
+        "art_no": "52",
+        "phrase": "超過一個月以上",
+        "quote": "送資料者外，發卡機構將持卡人延遲繳款超過一個月以上、強制停卡、催收及呆帳等信用不良之紀錄登錄於聯徵",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380055"
+      },
+      {
+        "pcode": "G0380069",
+        "law_name": "信用合作社社員代表理事監事經理人應具備資格條件及選聘辦法",
+        "category": "命令",
+        "art_no": "4",
+        "phrase": "逾三個月以上",
+        "quote": "對金融機構有保證債務，經通知其清償而逾三個月以上未清償者。\r 十一、為同一業務區域內其他信用合作",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380069"
+      },
+      {
+        "pcode": "G0380069",
+        "law_name": "信用合作社社員代表理事監事經理人應具備資格條件及選聘辦法",
+        "category": "命令",
+        "art_no": "7",
+        "phrase": "逾三個月以上",
+        "quote": "對金融機構有保證債務，經通知其清償而逾三個月以上未清償者。\r 十四、其他重大喪失債信情事尚未了結",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380069"
+      },
+      {
+        "pcode": "G0380084",
+        "law_name": "工業銀行設立及管理辦法",
+        "category": "命令",
+        "art_no": "14",
+        "phrase": "超過一年以上",
+        "quote": "、工業銀行對其他銀行之長期投資或持股超過一年以上者，其上會計年底之投資帳面淨額，及當年度新增銀行",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380084"
+      },
+      {
+        "pcode": "G0380141",
+        "law_name": "信用合作社投資有價證券辦法",
+        "category": "命令",
+        "art_no": "12",
+        "phrase": "超過一年以上",
+        "quote": "之餘額：\r 一、信用合作社對銀行持股超過一年以上者，其原始取得成本。\r 二、持有各合作社聯合社社",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380141"
+      },
+      {
+        "pcode": "G0390012",
+        "law_name": "財政部所屬金融保險事業機構人員退休撫卹及資遣辦法",
+        "category": "命令",
+        "art_no": "36",
+        "phrase": "逾一個月以上",
+        "quote": "再任日數不足一個月者，以一個月計算；逾一個月以上者，畸零日數不計，並繳回原服務機構或本部。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390012"
+      },
+      {
+        "pcode": "G0390085",
+        "law_name": "保險業財務報告編製準則",
+        "category": "命令",
+        "art_no": "9",
+        "phrase": "超過一年以上",
+        "quote": "進行評估。\r 2.投資性不動產已訂定超過一年以上之租賃契約者，應採收益法評價，並應依下列規定辦理",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390085"
+      },
+      {
+        "pcode": "G0390085",
+        "law_name": "保險業財務報告編製準則",
+        "category": "命令",
+        "art_no": "9",
+        "phrase": "超過一年以上",
+        "quote": "率加五碼。\r 3.投資性不動產未訂定超過一年以上租賃契約或契約終止、解除、失效等已超過一年以上者",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390085"
+      },
+      {
+        "pcode": "G0390085",
+        "law_name": "保險業財務報告編製準則",
+        "category": "命令",
+        "art_no": "9",
+        "phrase": "超過一年以上",
+        "quote": "上租賃契約或契約終止、解除、失效等已超過一年以上者，應採用成本法。\r 4.自選定採用之時起，應就",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0390085"
+      },
+      {
+        "pcode": "G0400005",
+        "law_name": "證券金融事業管理規則",
+        "category": "命令",
+        "art_no": "38",
+        "phrase": "逾三個月以上",
+        "quote": "限：\r 一、在證券商訂立委託買賣契約逾三個月以上之客戶。\r 二、辦理有價證券借貸業務或有價證券融",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400005"
+      },
+      {
+        "pcode": "G0400069",
+        "law_name": "公開發行公司取得或處分資產處理準則",
+        "category": "命令",
+        "art_no": "16",
+        "phrase": "逾一年以上",
+        "quote": "達貸放評估總值之七成以上及貸放期間已逾一年以上。但金融機構與交易之一方互為關係人者，不適用之。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400069"
+      },
+      {
+        "pcode": "G0400135",
+        "law_name": "證券商辦理有價證券借貸管理辦法",
+        "category": "命令",
+        "art_no": "9",
+        "phrase": "逾三個月以上",
+        "quote": "以下列為限：\r 一、訂立委託買賣契約逾三個月以上者。\r 二、其他辦理有價證券借貸業務或有價證券融",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0400135"
+      },
+      {
+        "pcode": "G0420007",
+        "law_name": "中央銀行人事管理準則",
+        "category": "命令",
+        "art_no": "35-1",
+        "phrase": "逾一個月以上",
+        "quote": "；再任月數不足一個月者，以一個月計；逾一個月以上者，畸零日數不計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0420007"
+      },
+      {
+        "pcode": "G0420008",
+        "law_name": "中央銀行所屬事業機構人事管理辦法",
+        "category": "命令",
+        "art_no": "32",
+        "phrase": "逾一個月以上",
+        "quote": "再任日數不足一個月者，以一個月計算；逾一個月以上者，畸零日數不計，並繳回兩廠。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0420008"
+      },
+      {
+        "pcode": "H0080087",
+        "law_name": "短期補習班設立及管理準則",
+        "category": "命令",
+        "art_no": "7",
+        "phrase": "逾六個月以上",
+        "quote": "一個月至一年六個月。\r 前項修業期間逾六個月以上一年以下者，應分為二期；逾一年者，應分為三期，每",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0080087"
+      },
+      {
+        "pcode": "H0150051",
+        "law_name": "公立學校教職員退休資遣撫卹條例施行細則",
+        "category": "命令",
+        "art_no": "38",
+        "phrase": "逾一個月以上",
+        "quote": "其再任月數不足一個月者，以一個月計；逾一個月以上者，畸零日數不計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150051"
+      },
+      {
+        "pcode": "H0150058",
+        "law_name": "公立學校教職員個人專戶制退休資遣撫卹條例施行細則",
+        "category": "命令",
+        "art_no": "29",
+        "phrase": "逾一個月以上",
+        "quote": "其再任月數不足一個月者，以一個月計；逾一個月以上者，畸零日數不計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0150058"
+      },
+      {
+        "pcode": "I0040044",
+        "law_name": "受刑人外出實施辦法",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "逾三個月以上",
+        "quote": "期徒刑執行逾三分之一，且在監執行期間逾三個月以上。\r 二、行狀善良，指受刑人執行中最近六個月內無",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040044"
+      },
+      {
+        "pcode": "J0020032",
+        "law_name": "土石採取法施行細則",
+        "category": "命令",
+        "art_no": "20",
+        "phrase": "超過一個月以上",
+        "quote": "務；土石採取場負責人因故未能親駐現場超過一個月以上者，土石採取人應即指定具備規定資格之人暫代其職務",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0020032"
+      },
+      {
+        "pcode": "J0050018",
+        "law_name": "科技產業園區土地租用及費用計收標準",
+        "category": "命令",
+        "art_no": "4",
+        "phrase": "超過二十公尺以上",
+        "quote": "，面臨幹道寬度二十公尺以下為六公尺，超過二十公尺以上為八公尺。\r 租用其他各科技產業園區土地者，應按",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0050018"
+      },
+      {
+        "pcode": "J0080027",
+        "law_name": "臺灣省攤販管理規則（88.06.30  訂定）",
+        "category": "命令",
+        "art_no": "14",
+        "phrase": "逾三個月以上",
+        "quote": "、地點、時間者。\r 三、無故停止營業逾三個月以上者。\r 四、將攤位出租、轉讓或交由他人代為營業者",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080027"
+      },
+      {
+        "pcode": "J0080063",
+        "law_name": "提供第三方支付服務之事業或人員洗錢防制及服務能量登錄辦法",
+        "category": "命令",
+        "art_no": "13",
+        "phrase": "逾三個月以上",
+        "quote": "始提供第三方支付服務後，自行停止營業逾三個月以上。\r 九、其他違反本法、資恐防制法、本辦法、提供",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080063"
+      },
+      {
+        "pcode": "J0110029",
+        "law_name": "河川管理辦法",
+        "category": "命令",
+        "art_no": "50",
+        "phrase": "超過五十公分以上",
+        "quote": "五、親水場地。\r 前項許可事項之設施超過五十公分以上者，以可拆卸式之臨時性設施為限，申請使用人應負責",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0110029"
+      },
+      {
+        "pcode": "J0120011",
+        "law_name": "經濟部所屬事業人員退休撫卹及資遣辦法",
+        "category": "命令",
+        "art_no": "28",
+        "phrase": "逾一個月以上",
+        "quote": "再任日數不足一個月者，以一個月計算；逾一個月以上者，畸零日數不計，並繳回原機構或本部。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0120011"
+      },
+      {
+        "pcode": "J0170008",
+        "law_name": "消費爭議調解辦法",
+        "category": "命令",
+        "art_no": "12",
+        "phrase": "超過五人以上",
+        "quote": "同一消費爭議事件之調解申請人數超過五人以上，未共同委任代理人者，得選定一人至三人出席調解委",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170008"
+      },
+      {
+        "pcode": "K0030014",
+        "law_name": "臨近電化鐵路設施防護辦法",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "超過一公里以上",
+        "quote": "含金屬遮蔽之通信線路，與鐵路平行長度超過一公里以上者，應更換為含有金屬遮蔽之電纜，並將金屬遮蔽予以",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0030014"
+      },
+      {
+        "pcode": "K0040014",
+        "law_name": "道路交通標誌標線號誌設置規則",
+        "category": "命令",
+        "art_no": "33",
+        "phrase": "超過一○公里以上",
+        "quote": "誌：\r 一、郊區道路設有號誌，其間距超過一○公里以上者。\r 二、高速公路隧道前或交流道進出口設有號誌",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040014"
+      },
+      {
+        "pcode": "K0040031",
+        "law_name": "民營汽車駕駛人訓練機構管理辦法",
+        "category": "命令",
+        "art_no": "13",
+        "phrase": "逾一年以上",
+        "quote": "起一年內未開班招生訓練或因故停止招生逾一年以上者，原核准立案之該管公路主管機關，得廢止其立案證",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040031"
+      },
+      {
+        "pcode": "K0040045",
+        "law_name": "車輛行車事故鑑定及覆議作業辦法",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "逾六個月以上",
+        "quote": "請或警（憲）機關移送之案件距肇事日期逾六個月以上。但因天災或其他不可歸責之事由而遲誤該期限者，不",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040045"
+      },
+      {
+        "pcode": "K0060153",
+        "law_name": "無線廣播電視電臺設置使用管理辦法（109.11.24 訂定）",
+        "category": "命令",
+        "art_no": "10",
+        "phrase": "逾十五年以上",
+        "quote": "幅廣播電臺遷移發射地址，電臺設立地點逾十五年以上，且遷移距離不超過十五公里者，遷移電臺應與受干擾",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060153"
+      },
+      {
+        "pcode": "K0090041",
+        "law_name": "航空器飛航作業管理規則",
+        "category": "命令",
+        "art_no": "225",
+        "phrase": "超過三十分鐘以上",
+        "quote": "供全體組員及十分之一乘員於此高度飛航超過三十分鐘以上之飛航部分使用之氧氣量。\r 二、於壓力高度一萬三",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090041"
+      },
+      {
+        "pcode": "K0090041",
+        "law_name": "航空器飛航作業管理規則",
+        "category": "命令",
+        "art_no": "249",
+        "phrase": "超過一小時以上",
+        "quote": "及裝備百分之一百五十以上之負載，運作超過一小時以上之電力。\r 二、陀螺式儀表應配備二套獨立之驅動源",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090041"
+      },
+      {
+        "pcode": "K0090041",
+        "law_name": "航空器飛航作業管理規則",
+        "category": "命令",
+        "art_no": "77",
+        "phrase": "超過三十分鐘以上",
+        "quote": "體組員及十分之一乘客於此艙壓高度飛航超過三十分鐘以上之飛航部分使用之氧氣量。\r 二、航空器於壓力高度",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090041"
+      },
+      {
+        "pcode": "K0090047",
+        "law_name": "民用航空乘客與航空器運送人運送糾紛調處辦法",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "逾五小時以上",
+        "quote": "說明原因及處理方式。\r 前項遲延時間逾五小時以上，且乘客未接受運送人安排者，得向原售票單位辦理退",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0090047"
+      },
+      {
+        "pcode": "K0110002",
+        "law_name": "旅行業管理規則",
+        "category": "命令",
+        "art_no": "19",
+        "phrase": "逾十分鐘以上",
+        "quote": "練節次十分之一。\r 每節課遲到或早退逾十分鐘以上者，以缺課一節論計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110002"
+      },
+      {
+        "pcode": "K0110003",
+        "law_name": "導遊人員管理規則",
+        "category": "命令",
+        "art_no": "27",
+        "phrase": "逾十分鐘以上",
+        "quote": "練節次十分之一。\r 每節課遲到或早退逾十分鐘以上者，以缺課一節論計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110003"
+      },
+      {
+        "pcode": "K0110022",
+        "law_name": "領隊人員管理規則",
+        "category": "命令",
+        "art_no": "27",
+        "phrase": "逾十分鐘以上",
+        "quote": "練節次十分之一。\r 每節課遲到或早退逾十分鐘以上者，以缺課一節論計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0110022"
+      },
+      {
+        "pcode": "L0020069",
+        "law_name": "醫療廢棄物共同清除處理機構管理辦法",
+        "category": "命令",
+        "art_no": "24",
+        "phrase": "超過三個月以上",
+        "quote": "共同清除、處理機構暫停營運超過三個月以上者，應於屆滿三個月後十五日內報請備查，並繳回營運",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020069"
+      },
+      {
+        "pcode": "L0020072",
+        "law_name": "衛生主管機關輔導設置醫療廢棄物清除處理設施管理辦法",
+        "category": "命令",
+        "art_no": "12",
+        "phrase": "超過三個月以上",
+        "quote": "醫療廢棄物清除處理設施暫停營運超過三個月以上者，應於屆滿三個月後十五日內報請直轄市或縣（市）",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020072"
+      },
+      {
+        "pcode": "M0070017",
+        "law_name": "農會漁會信用部資產評估損失準備提列及逾期放款催收款呆帳處理辦法",
+        "category": "命令",
+        "art_no": "7",
+        "phrase": "逾六個月以上",
+        "quote": "三、中長期分期償還放款未按期攤還逾六個月以上者。\r 四、放款清償期雖未屆滿三個月或六個月，但",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0070017"
+      },
+      {
+        "pcode": "M0070056",
+        "law_name": "全國農業金庫投資有價證券之種類及限額標準",
+        "category": "命令",
+        "art_no": "3",
+        "phrase": "超過一年以上",
+        "quote": "：\r 一、全國農業金庫對其他銀行持股超過一年以上者，其原始取得成本。但轉投資海外子銀行金額不在此",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0070056"
+      },
+      {
+        "pcode": "M0100010",
+        "law_name": "農田水利會會務委員選舉罷免辦法",
+        "category": "命令",
+        "art_no": "5",
+        "phrase": "超過七萬公頃以上",
+        "quote": "滿七萬公頃者，二十九名。\r 九、面積超過七萬公頃以上者，三十三名。\r 農田水利會事業區域內灌溉排水之",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0100010"
+      },
+      {
+        "pcode": "N0060009",
+        "law_name": "職業安全衛生設施規則",
+        "category": "命令",
+        "art_no": "309",
+        "phrase": "超過四公尺以上",
+        "quote": "室內作業場所，除設備及自地面算起高度超過四公尺以上之空間不計外，每一勞工原則上應有十立方公尺以上之",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009"
+      },
+      {
+        "pcode": "N0060009",
+        "law_name": "職業安全衛生設施規則",
+        "category": "命令",
+        "art_no": "36",
+        "phrase": "超過十五度以上",
+        "quote": "設置有扶手者，不在此限。\r 三、傾斜超過十五度以上者，應設置踏條或採取防止溜滑之措施。\r 四、有墜",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009"
+      },
+      {
+        "pcode": "N0060009",
+        "law_name": "職業安全衛生設施規則",
+        "category": "命令",
+        "art_no": "36",
+        "phrase": "超過八公尺以上",
+        "quote": "設置平台一處。\r 六、營建使用之高度超過八公尺以上之階梯，應於每隔七公尺內設置平台一處。\r 七、通",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060009"
+      },
+      {
+        "pcode": "N0060014",
+        "law_name": "營造安全衛生設施標準",
+        "category": "命令",
+        "art_no": "160",
+        "phrase": "超過二層以上",
+        "quote": "承受臺應維持臺面距拆除層位之高度，不超過二層以上。但拆除層位距地面三層高度以下者，不在此限。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014"
+      },
+      {
+        "pcode": "N0060014",
+        "law_name": "營造安全衛生設施標準",
+        "category": "命令",
+        "art_no": "54",
+        "phrase": "超過四公尺以上",
+        "quote": "法使與立柱紮結牢固。橫檔垂直間距不得超過四公尺以上，其最低位置不得高於地面三公尺以上。\r 六、水平",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060014"
+      },
+      {
+        "pcode": "O0020010",
+        "law_name": "廢棄物焚化爐空氣污染物排放標準",
+        "category": "命令",
+        "art_no": "10",
+        "phrase": "超過二一％以上",
+        "quote": "氧燃燒系統，即輸入焚化爐之空氣含氧量超過二一％以上時，其排氣含氧量以一一％為參考基準，校正公式如下",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020010"
+      },
+      {
+        "pcode": "O0020031",
+        "law_name": "廢棄物焚化爐戴奧辛管制及排放標準",
+        "category": "命令",
+        "art_no": "6",
+        "phrase": "超過二十一％以上",
+        "quote": "氧燃燒系統，即輸入焚化爐之空氣含氧量超過二十一％以上時，其排氣含氧量以十一％為參考基準，校正公式如下",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020031"
+      },
+      {
+        "pcode": "O0020037",
+        "law_name": "中小型廢棄物焚化爐戴奧辛管制及排放標準",
+        "category": "命令",
+        "art_no": "6",
+        "phrase": "超過二十一％以上",
+        "quote": "氧燃燒系統，即輸入焚化爐之空氣含氧量超過二十一％以上時，其排氣含氧量以十一％為參考基準，校正公式如下",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0020037"
+      },
+      {
+        "pcode": "O0040054",
+        "law_name": "水污染防治措施及檢測申報管理辦法",
+        "category": "命令",
+        "art_no": "39",
+        "phrase": "超過三十日以上",
+        "quote": "作業環境外者，於作業環境內，貯留期間超過三十日以上，且未取得經核發機關核准之其他水措，應停止產生廢",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0040054"
+      },
+      {
+        "pcode": "O0050034",
+        "law_name": "經濟部事業廢棄物共同清除處理機構管理辦法",
+        "category": "命令",
+        "art_no": "17",
+        "phrase": "超過三個月以上",
+        "quote": "共同清除、共同處理機構暫停營業超過三個月以上者，應於滿三個月後十五日內報請經濟部備查，並繳回",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0050034"
+      },
+      {
+        "pcode": "O0050035",
+        "law_name": "教育機構事業廢棄物共同清除處理機構管理辦法",
+        "category": "命令",
+        "art_no": "19",
+        "phrase": "超過三個月以上",
+        "quote": "。\r 共同清除、共同處理機構暫停營運超過三個月以上者，至遲應於屆滿三個月後十五日內向本部報備，並繳",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0050035"
+      },
+      {
+        "pcode": "O0130006",
+        "law_name": "公告場所室內空氣品質檢驗測定管理辦法",
+        "category": "命令",
+        "art_no": "13",
+        "phrase": "超過四千平方公尺以上",
+        "quote": "置一台自動監測設施。但其樓地板面積有超過四千平方公尺以上之單一無隔間室內空間，得減半計算應設置自動監測設",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=O0130006"
+      },
+      {
+        "pcode": "S0070002",
+        "law_name": "公教人員保險法施行細則",
+        "category": "命令",
+        "art_no": "88",
+        "phrase": "逾一個月以上",
+        "quote": "止或喪失領受權利，或暫停發給給付期間逾一個月以上等情形，承保機關應以書面通知領受人及要保機關或超",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0070002"
+      },
+      {
+        "pcode": "S0080035",
+        "law_name": "公務人員退休資遣撫卹法施行細則",
+        "category": "命令",
+        "art_no": "37",
+        "phrase": "逾一個月以上",
+        "quote": "其再任月數不足一個月者，以一個月計；逾一個月以上者，畸零日數不計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0080035"
+      },
+      {
+        "pcode": "S0080049",
+        "law_name": "公務人員個人專戶制退休資遣撫卹法施行細則",
+        "category": "命令",
+        "art_no": "30",
+        "phrase": "逾一個月以上",
+        "quote": "其再任月數不足一個月者，以一個月計；逾一個月以上者，畸零日數不計。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0080049"
+      },
+      {
+        "pcode": "S0110013",
+        "law_name": "中央文職公教人員生活必需品配給辦法",
+        "category": "命令",
+        "art_no": "5",
+        "phrase": "超過廿歲以上",
+        "quote": "領）。\r 三、廿歲以下之未婚子女（其超過廿歲以上在校肄業而確無職業或受禁治產之宣告尚未撤銷或確屬",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0110013"
+      },
+      {
+        "pcode": "S0110039",
+        "law_name": "行政院及所屬各級機關精簡人員優惠退離辦法",
+        "category": "命令",
+        "art_no": "5",
+        "phrase": "逾一個月以上",
+        "quote": "再任日數不足一個月者，以一個月計算；逾一個月以上者，畸零日數不計。並繳回原服務機關、改隸機關或上",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=S0110039"
+      },
+      {
+        "pcode": "T0010006",
+        "law_name": "主計人員獎懲辦法",
+        "category": "命令",
+        "art_no": "8",
+        "phrase": "逾五日以上",
+        "quote": "算、預算編製，無故未依規定期限送達，逾五日以上九日以內，或內容有錯誤。\r 二、年度決算或半年結",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0010006"
+      },
+      {
+        "pcode": "T0010006",
+        "law_name": "主計人員獎懲辦法",
+        "category": "命令",
+        "art_no": "8",
+        "phrase": "逾五日以上",
+        "quote": "決算或半年結算報告未依規定期限送達，逾五日以上九日以內，或內容有錯誤。\r 三、全年度各月份會計",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0010006"
+      },
+      {
+        "pcode": "T0010006",
+        "law_name": "主計人員獎懲辦法",
+        "category": "命令",
+        "art_no": "8",
+        "phrase": "逾五日以上",
+        "quote": "計人事資料、報表，未依規定期限送達，逾五日以上，且內容時有錯誤或對各種人事案件不依規定辦理。",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0010006"
+      },
+      {
+        "pcode": "T0010006",
+        "law_name": "主計人員獎懲辦法",
+        "category": "命令",
+        "art_no": "9",
+        "phrase": "逾十日以上",
+        "quote": "、預算之編製，無故未依規定期限送達，逾十日以上，或內容有重大錯誤。\r 二、年度決算未依規定期限",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0010006"
+      },
+      {
+        "pcode": "T0010006",
+        "law_name": "主計人員獎懲辦法",
+        "category": "命令",
+        "art_no": "9",
+        "phrase": "逾十日以上",
+        "quote": "。\r 二、年度決算未依規定期限送達，逾十日以上，或內容有重大錯誤。\r 三、全年度各月份會計報告",
+        "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=T0010006"
+      }
+    ]
+  },
+  "core_statutes": [
+    {
+      "pcode": "A0000001",
+      "name": "中華民國憲法",
+      "category": "憲法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000001",
+      "total_articles": 175,
+      "active_articles": 175,
+      "deleted_articles": 0,
+      "internal_zhunyong_edges": 0,
+      "outbound_zhunyong_edges": 0,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [],
+      "most_zhunyong_targeted_articles": [],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": []
+    },
+    {
+      "pcode": "A0000002",
+      "name": "中華民國憲法增修條文",
+      "category": "憲法",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000002",
+      "total_articles": 12,
+      "active_articles": 12,
+      "deleted_articles": 0,
+      "internal_zhunyong_edges": 0,
+      "outbound_zhunyong_edges": 0,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [],
+      "most_zhunyong_targeted_articles": [],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": []
+    },
+    {
+      "pcode": "B0000001",
+      "name": "民法",
+      "category": "法律",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0000001",
+      "total_articles": 1439,
+      "active_articles": 1374,
+      "deleted_articles": 65,
+      "internal_zhunyong_edges": 193,
+      "outbound_zhunyong_edges": 0,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [
+        "796-2",
+        "796-1",
+        "796"
+      ],
+      "most_zhunyong_targeted_articles": [
+        {
+          "art_no": "1055-1",
+          "inbound_zhunyong_count": 5
+        },
+        {
+          "art_no": "1055",
+          "inbound_zhunyong_count": 4
+        },
+        {
+          "art_no": "1055-2",
+          "inbound_zhunyong_count": 4
+        },
+        {
+          "art_no": "2",
+          "inbound_zhunyong_count": 3
+        },
+        {
+          "art_no": "839",
+          "inbound_zhunyong_count": 3
+        },
+        {
+          "art_no": "892",
+          "inbound_zhunyong_count": 3
+        },
+        {
+          "art_no": "899",
+          "inbound_zhunyong_count": 3
+        },
+        {
+          "art_no": "1057",
+          "inbound_zhunyong_count": 2
+        }
+      ],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": []
+    },
+    {
+      "pcode": "C0000001",
+      "name": "中華民國刑法",
+      "category": "法律",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001",
+      "total_articles": 422,
+      "active_articles": 402,
+      "deleted_articles": 20,
+      "internal_zhunyong_edges": 17,
+      "outbound_zhunyong_edges": 0,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [
+        "8",
+        "7"
+      ],
+      "most_zhunyong_targeted_articles": [
+        {
+          "art_no": "323",
+          "inbound_zhunyong_count": 3
+        },
+        {
+          "art_no": "173",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "324",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "174",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "175",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "176",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "178",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "183",
+          "inbound_zhunyong_count": 1
+        }
+      ],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": []
+    },
+    {
+      "pcode": "N0030001",
+      "name": "勞動基準法",
+      "category": "法律",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001",
+      "total_articles": 98,
+      "active_articles": 98,
+      "deleted_articles": 0,
+      "internal_zhunyong_edges": 2,
+      "outbound_zhunyong_edges": 0,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [
+        "14",
+        "17"
+      ],
+      "most_zhunyong_targeted_articles": [
+        {
+          "art_no": "16",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "17",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "59",
+          "inbound_zhunyong_count": 1
+        }
+      ],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": []
+    },
+    {
+      "pcode": "K0040012",
+      "name": "道路交通管理處罰條例",
+      "category": "法律",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0040012",
+      "total_articles": 134,
+      "active_articles": 127,
+      "deleted_articles": 7,
+      "internal_zhunyong_edges": 0,
+      "outbound_zhunyong_edges": 0,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [],
+      "most_zhunyong_targeted_articles": [
+        {
+          "art_no": "7-1",
+          "inbound_zhunyong_count": 1
+        }
+      ],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": []
+    },
+    {
+      "pcode": "G0340003",
+      "name": "所得稅法",
+      "category": "法律",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003",
+      "total_articles": 198,
+      "active_articles": 165,
+      "deleted_articles": 33,
+      "internal_zhunyong_edges": 20,
+      "outbound_zhunyong_edges": 0,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [
+        "17",
+        "14",
+        "5"
+      ],
+      "most_zhunyong_targeted_articles": [
+        {
+          "art_no": "5",
+          "inbound_zhunyong_count": 3
+        },
+        {
+          "art_no": "14",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "44",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "80",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "81",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "83",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "83-1",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "84",
+          "inbound_zhunyong_count": 2
+        }
+      ],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [
+        {
+          "pcode": "G0340003",
+          "law_name": "所得稅法",
+          "category": "法律",
+          "art_no": "14",
+          "value": 300000,
+          "unit": "元",
+          "lt_quote": "超過十五萬元乘以退職服務年資之金額，未達三十萬元乘以退職服務年資之金額部分，以其半數為所得額",
+          "gt_quote": "額部分，以其半數為所得額。\r （三）超過三十萬元乘以退職服務年資之金額部分，全數為所得額。",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003"
+        }
+      ],
+      "threshold_overlaps": []
+    },
+    {
+      "pcode": "J0080001",
+      "name": "公司法",
+      "category": "法律",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001",
+      "total_articles": 534,
+      "active_articles": 436,
+      "deleted_articles": 98,
+      "internal_zhunyong_edges": 116,
+      "outbound_zhunyong_edges": 2,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [
+        "108",
+        "208",
+        "57"
+      ],
+      "most_zhunyong_targeted_articles": [
+        {
+          "art_no": "73",
+          "inbound_zhunyong_count": 7
+        },
+        {
+          "art_no": "74",
+          "inbound_zhunyong_count": 7
+        },
+        {
+          "art_no": "187",
+          "inbound_zhunyong_count": 6
+        },
+        {
+          "art_no": "188",
+          "inbound_zhunyong_count": 6
+        },
+        {
+          "art_no": "178",
+          "inbound_zhunyong_count": 5
+        },
+        {
+          "art_no": "183",
+          "inbound_zhunyong_count": 5
+        },
+        {
+          "art_no": "198",
+          "inbound_zhunyong_count": 5
+        },
+        {
+          "art_no": "172",
+          "inbound_zhunyong_count": 4
+        }
+      ],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": [
+        {
+          "pcode": "J0080001",
+          "law_name": "公司法",
+          "category": "法律",
+          "art_no": "289",
+          "value": 10,
+          "unit": "日",
+          "le_line": "二、所申報之債權及股東權之審查期日及場所，其期間應在前款申報期間屆滿後十日以內。",
+          "ge_line": "一、債權及股東權之申報期日及場所，其期間應在裁定之日起十日以上，三十日以下。",
+          "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080001"
+        }
+      ]
+    },
+    {
+      "pcode": "A0030055",
+      "name": "行政程序法",
+      "category": "法律",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030055",
+      "total_articles": 176,
+      "active_articles": 174,
+      "deleted_articles": 2,
+      "internal_zhunyong_edges": 3,
+      "outbound_zhunyong_edges": 1,
+      "internal_zhunyong_cycles": [],
+      "deepest_internal_zhunyong_chain": [
+        "70",
+        "69"
+      ],
+      "most_zhunyong_targeted_articles": [
+        {
+          "art_no": "33",
+          "inbound_zhunyong_count": 14
+        },
+        {
+          "art_no": "32",
+          "inbound_zhunyong_count": 13
+        },
+        {
+          "art_no": "68",
+          "inbound_zhunyong_count": 2
+        },
+        {
+          "art_no": "120",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "121",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "48",
+          "inbound_zhunyong_count": 1
+        },
+        {
+          "art_no": "69",
+          "inbound_zhunyong_count": 1
+        }
+      ],
+      "silver_penalties_count": 0,
+      "inverted_fines": [],
+      "inverted_terms": [],
+      "anomalous_terms": [],
+      "threshold_gaps": [],
+      "threshold_overlaps": []
+    }
+  ]
+}

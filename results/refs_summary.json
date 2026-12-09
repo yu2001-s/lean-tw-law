@@ -1,0 +1,427 @@
+{
+  "total_extracted": 226568,
+  "total_verified": 224185,
+  "historical_refs": 1334,
+  "by_outcome": {
+    "ok": 224185,
+    "refToRepealed": 572,
+    "danglingParagraph": 412,
+    "danglingLaw": 47,
+    "danglingArticle": 362,
+    "danglingItem": 727,
+    "refToDeleted": 263
+  },
+  "verified_by_kind": {
+    "relative": 86471,
+    "intra": 86270,
+    "inter": 51444
+  },
+  "verified_by_verb": {
+    "其他": 133623,
+    "依": 61470,
+    "適用": 4926,
+    "違反": 11337,
+    "準用": 12829
+  },
+  "verified_by_src_category": {
+    "憲法": 84,
+    "法律": 68214,
+    "命令": 155887
+  },
+  "total_structural_faults": 1849,
+  "faults_by_kind": {
+    "refToRepealed": 364,
+    "danglingArticle": 266,
+    "danglingItem": 574,
+    "danglingLaw": 37,
+    "danglingParagraph": 276,
+    "refToDeleted": 205,
+    "selfRef": 88,
+    "duplicateNumber": 5,
+    "numberingGap": 2,
+    "textAnomaly": 20,
+    "unbalancedParens": 12
+  },
+  "faults_by_category": {
+    "憲法": 1,
+    "法律": 396,
+    "命令": 1452
+  },
+  "faults_by_kind_and_category": {
+    "refToRepealed": {
+      "憲法": 1,
+      "法律": 107,
+      "命令": 256
+    },
+    "danglingArticle": {
+      "法律": 64,
+      "命令": 202
+    },
+    "danglingItem": {
+      "法律": 81,
+      "命令": 493
+    },
+    "danglingLaw": {
+      "法律": 12,
+      "命令": 25
+    },
+    "danglingParagraph": {
+      "法律": 69,
+      "命令": 207
+    },
+    "refToDeleted": {
+      "法律": 52,
+      "命令": 153
+    },
+    "selfRef": {
+      "法律": 11,
+      "命令": 77
+    },
+    "duplicateNumber": {
+      "命令": 5
+    },
+    "numberingGap": {
+      "命令": 2
+    },
+    "textAnomaly": {
+      "命令": 20
+    },
+    "unbalancedParens": {
+      "命令": 12
+    }
+  },
+  "top_cited_laws": [
+    {
+      "pcode": "C0000001",
+      "law_name": "中華民國刑法",
+      "count": 1875
+    },
+    {
+      "pcode": "J0080001",
+      "law_name": "公司法",
+      "count": 1863
+    },
+    {
+      "pcode": "B0010001",
+      "law_name": "民事訴訟法",
+      "count": 1775
+    },
+    {
+      "pcode": "C0010001",
+      "law_name": "刑事訴訟法",
+      "count": 1747
+    },
+    {
+      "pcode": "B0000001",
+      "law_name": "民法",
+      "count": 1693
+    },
+    {
+      "pcode": "G0400001",
+      "law_name": "證券交易法",
+      "count": 1395
+    },
+    {
+      "pcode": "I0050021",
+      "law_name": "個人資料保護法",
+      "count": 1211
+    },
+    {
+      "pcode": "K0040012",
+      "law_name": "道路交通管理處罰條例",
+      "count": 1105
+    },
+    {
+      "pcode": "G0340003",
+      "law_name": "所得稅法",
+      "count": 1100
+    },
+    {
+      "pcode": "G0380001",
+      "law_name": "銀行法",
+      "count": 1092
+    },
+    {
+      "pcode": "A0030243",
+      "law_name": "法官法",
+      "count": 1013
+    },
+    {
+      "pcode": "H0150049",
+      "law_name": "公立學校教職員退休資遣撫卹條例",
+      "count": 950
+    },
+    {
+      "pcode": "N0090001",
+      "law_name": "就業服務法",
+      "count": 933
+    },
+    {
+      "pcode": "G0390002",
+      "law_name": "保險法",
+      "count": 882
+    },
+    {
+      "pcode": "S0080034",
+      "law_name": "公務人員退休資遣撫卹法",
+      "count": 864
+    },
+    {
+      "pcode": "D0080132",
+      "law_name": "入出國及移民法",
+      "count": 795
+    },
+    {
+      "pcode": "Q0010001",
+      "law_name": "臺灣地區與大陸地區人民關係條例",
+      "count": 778
+    },
+    {
+      "pcode": "J0030018",
+      "law_name": "用戶用電設備裝置規則",
+      "count": 726
+    },
+    {
+      "pcode": "A0030057",
+      "law_name": "政府採購法",
+      "count": 704
+    },
+    {
+      "pcode": "J0070007",
+      "law_name": "專利法",
+      "count": 703
+    },
+    {
+      "pcode": "A0030320",
+      "law_name": "國民法官法",
+      "count": 697
+    },
+    {
+      "pcode": "A0030154",
+      "law_name": "行政訴訟法",
+      "count": 660
+    },
+    {
+      "pcode": "O0020001",
+      "law_name": "空氣污染防制法",
+      "count": 654
+    },
+    {
+      "pcode": "G0350001",
+      "law_name": "關稅法",
+      "count": 613
+    },
+    {
+      "pcode": "D0020010",
+      "law_name": "公職人員選舉罷免法",
+      "count": 613
+    },
+    {
+      "pcode": "O0050001",
+      "law_name": "廢棄物清理法",
+      "count": 605
+    },
+    {
+      "pcode": "G0400121",
+      "law_name": "證券投資信託及顧問法",
+      "count": 595
+    },
+    {
+      "pcode": "H0020040",
+      "law_name": "教師法",
+      "count": 584
+    },
+    {
+      "pcode": "I0020030",
+      "law_name": "財團法人法",
+      "count": 578
+    },
+    {
+      "pcode": "N0060001",
+      "law_name": "職業安全衛生法",
+      "count": 574
+    }
+  ],
+  "top_cited_articles": [
+    {
+      "pcode": "N0090001",
+      "law_name": "就業服務法",
+      "art_no": "46",
+      "count": 477
+    },
+    {
+      "pcode": "G0340107",
+      "law_name": "規費法",
+      "art_no": "10",
+      "count": 350
+    },
+    {
+      "pcode": "G0400121",
+      "law_name": "證券投資信託及顧問法",
+      "art_no": "103",
+      "count": 205
+    },
+    {
+      "pcode": "G0400001",
+      "law_name": "證券交易法",
+      "art_no": "66",
+      "count": 192
+    },
+    {
+      "pcode": "I0050021",
+      "law_name": "個人資料保護法",
+      "art_no": "11",
+      "count": 173
+    },
+    {
+      "pcode": "G0400100",
+      "law_name": "期貨交易法",
+      "art_no": "100",
+      "count": 166
+    },
+    {
+      "pcode": "K0040012",
+      "law_name": "道路交通管理處罰條例",
+      "art_no": "35",
+      "count": 161
+    },
+    {
+      "pcode": "H0020040",
+      "law_name": "教師法",
+      "art_no": "14",
+      "count": 160
+    },
+    {
+      "pcode": "N0090064",
+      "law_name": "外國技術人力工作資格及許可管理辦法",
+      "art_no": "5",
+      "count": 129
+    },
+    {
+      "pcode": "A0030243",
+      "law_name": "法官法",
+      "art_no": "5",
+      "count": 127
+    },
+    {
+      "pcode": "A0030057",
+      "law_name": "政府採購法",
+      "art_no": "22",
+      "count": 122
+    },
+    {
+      "pcode": "M0070066",
+      "law_name": "辦理政策性農業專案貸款辦法",
+      "art_no": "2",
+      "count": 119
+    },
+    {
+      "pcode": "D0120029",
+      "law_name": "各類場所消防安全設備設置標準",
+      "art_no": "12",
+      "count": 117
+    },
+    {
+      "pcode": "G0390005",
+      "law_name": "保險代理人管理規則",
+      "art_no": "6",
+      "count": 110
+    },
+    {
+      "pcode": "G0390068",
+      "law_name": "保險經紀人管理規則",
+      "art_no": "6",
+      "count": 110
+    },
+    {
+      "pcode": "M0050051",
+      "law_name": "遠洋漁業條例",
+      "art_no": "13",
+      "count": 108
+    },
+    {
+      "pcode": "H0070071",
+      "law_name": "教保服務人員條例",
+      "art_no": "12",
+      "count": 106
+    },
+    {
+      "pcode": "K0040012",
+      "law_name": "道路交通管理處罰條例",
+      "art_no": "21",
+      "count": 105
+    },
+    {
+      "pcode": "I0020024",
+      "law_name": "信託法",
+      "art_no": "76",
+      "count": 101
+    },
+    {
+      "pcode": "H0020040",
+      "law_name": "教師法",
+      "art_no": "15",
+      "count": 98
+    },
+    {
+      "pcode": "O0050001",
+      "law_name": "廢棄物清理法",
+      "art_no": "28",
+      "count": 97
+    },
+    {
+      "pcode": "T0020001",
+      "law_name": "預算法",
+      "art_no": "4",
+      "count": 96
+    },
+    {
+      "pcode": "I0050021",
+      "law_name": "個人資料保護法",
+      "art_no": "3",
+      "count": 95
+    },
+    {
+      "pcode": "I0020030",
+      "law_name": "財團法人法",
+      "art_no": "25",
+      "count": 93
+    },
+    {
+      "pcode": "I0050021",
+      "law_name": "個人資料保護法",
+      "art_no": "22",
+      "count": 88
+    },
+    {
+      "pcode": "A0030055",
+      "law_name": "行政程序法",
+      "art_no": "32",
+      "count": 85
+    },
+    {
+      "pcode": "G0340115",
+      "law_name": "所得基本稅額條例",
+      "art_no": "7",
+      "count": 84
+    },
+    {
+      "pcode": "G0340128",
+      "law_name": "特種貨物及勞務稅條例",
+      "art_no": "2",
+      "count": 82
+    },
+    {
+      "pcode": "A0030243",
+      "law_name": "法官法",
+      "art_no": "89",
+      "count": 81
+    },
+    {
+      "pcode": "D0080132",
+      "law_name": "入出國及移民法",
+      "art_no": "9",
+      "count": 80
+    }
+  ]
+}

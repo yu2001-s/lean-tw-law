@@ -1,0 +1,260 @@
+{
+  "fetched_at": "2026-12-09T13:55:40+00:00",
+  "sources": [
+    {
+      "id": "ch_law",
+      "url": "https://law.moj.gov.tw/api/ch/law/json",
+      "file": "ChLaw.json",
+      "moj_update_date": "2026/11/27 上午 12:00:00",
+      "record_count": 1351,
+      "zip_sha256": "13b5be7e911ab23bf82a24585a80c1c58df5cca7fdcc54bd394b78eaf442faf9",
+      "json_sha256": "a52c5b7c888e15e1017f7216c6658515a661c5dd74a8bbc74a6992c82071820b"
+    },
+    {
+      "id": "ch_order",
+      "url": "https://law.moj.gov.tw/api/ch/order/json",
+      "file": "ChOrder.json",
+      "moj_update_date": "2026/11/27 上午 12:00:00",
+      "record_count": 10458,
+      "zip_sha256": "a206dfce3b1876f1c4d2a477b78fa06c72f86d75a20da3c2d93452a8bfc94340",
+      "json_sha256": "22c4c05023855b9f3624d4d6ddb6ffeb622a020275b1099a3010a24ac32b5f9b"
+    }
+  ],
+  "stats": {
+    "total_laws": 11809,
+    "active_laws": 8283,
+    "repealed_laws": 3526,
+    "by_category": {
+      "憲法": {
+        "total_laws": 9,
+        "active_laws": 7,
+        "repealed_laws": 2,
+        "total_articles": 218,
+        "active_articles": 218,
+        "deleted_articles": 0,
+        "total_paragraphs": 295,
+        "total_items": 128,
+        "total_subitems": 6
+      },
+      "法律": {
+        "total_laws": 1342,
+        "active_laws": 1022,
+        "repealed_laws": 320,
+        "total_articles": 47161,
+        "active_articles": 46140,
+        "deleted_articles": 1021,
+        "total_paragraphs": 93601,
+        "total_items": 46483,
+        "total_subitems": 1773
+      },
+      "命令": {
+        "total_laws": 10458,
+        "active_laws": 7254,
+        "repealed_laws": 3204,
+        "total_articles": 174793,
+        "active_articles": 172128,
+        "deleted_articles": 2665,
+        "total_paragraphs": 315910,
+        "total_items": 287518,
+        "total_subitems": 53485
+      }
+    },
+    "total_articles": 222172,
+    "active_articles": 218486,
+    "deleted_articles": 3686,
+    "total_paragraphs": 409806,
+    "total_items": 334129,
+    "total_subitems": 55264,
+    "total_chapter_headers": 14849
+  },
+  "active_corpus_summary": {
+    "active_laws": 8283,
+    "articles_in_active_laws": 162404,
+    "inforce_articles_in_active_laws": 159231,
+    "deleted_articles_in_active_laws": 3173,
+    "paragraphs_in_active_laws": 271788,
+    "items_in_active_laws": 245919
+  },
+  "largest_active_statutes": [
+    {
+      "pcode": "B0000001",
+      "name": "民法",
+      "category": "法律",
+      "total_articles": 1439,
+      "active_articles": 1374,
+      "deleted_articles": 65,
+      "modified_date": "20260817"
+    },
+    {
+      "pcode": "B0010001",
+      "name": "民事訴訟法",
+      "category": "法律",
+      "total_articles": 800,
+      "active_articles": 695,
+      "deleted_articles": 105,
+      "modified_date": "20231129"
+    },
+    {
+      "pcode": "C0010001",
+      "name": "刑事訴訟法",
+      "category": "法律",
+      "total_articles": 712,
+      "active_articles": 703,
+      "deleted_articles": 9,
+      "modified_date": "20260513"
+    },
+    {
+      "pcode": "J0080001",
+      "name": "公司法",
+      "category": "法律",
+      "total_articles": 534,
+      "active_articles": 436,
+      "deleted_articles": 98,
+      "modified_date": "20251226"
+    },
+    {
+      "pcode": "C0000001",
+      "name": "中華民國刑法",
+      "category": "法律",
+      "total_articles": 422,
+      "active_articles": 402,
+      "deleted_articles": 20,
+      "modified_date": "20261120"
+    },
+    {
+      "pcode": "A0030154",
+      "name": "行政訴訟法",
+      "category": "法律",
+      "total_articles": 390,
+      "active_articles": 378,
+      "deleted_articles": 12,
+      "modified_date": "20220622"
+    },
+    {
+      "pcode": "G0390002",
+      "name": "保險法",
+      "category": "法律",
+      "total_articles": 266,
+      "active_articles": 256,
+      "deleted_articles": 10,
+      "modified_date": "20250618"
+    },
+    {
+      "pcode": "D0060001",
+      "name": "土地法",
+      "category": "法律",
+      "total_articles": 262,
+      "active_articles": 250,
+      "deleted_articles": 12,
+      "modified_date": "20240807"
+    },
+    {
+      "pcode": "F0120008",
+      "name": "軍事審判法",
+      "category": "法律",
+      "total_articles": 243,
+      "active_articles": 243,
+      "deleted_articles": 0,
+      "modified_date": "20190403"
+    },
+    {
+      "pcode": "G0400001",
+      "name": "證券交易法",
+      "category": "法律",
+      "total_articles": 229,
+      "active_articles": 210,
+      "deleted_articles": 19,
+      "modified_date": "20240807"
+    },
+    {
+      "pcode": "B0010008",
+      "name": "非訟事件法",
+      "category": "法律",
+      "total_articles": 223,
+      "active_articles": 143,
+      "deleted_articles": 80,
+      "modified_date": "20180613"
+    },
+    {
+      "pcode": "G0380001",
+      "name": "銀行法",
+      "category": "法律",
+      "total_articles": 204,
+      "active_articles": 185,
+      "deleted_articles": 19,
+      "modified_date": "20230628"
+    },
+    {
+      "pcode": "B0010048",
+      "name": "家事事件法",
+      "category": "法律",
+      "total_articles": 200,
+      "active_articles": 200,
+      "deleted_articles": 0,
+      "modified_date": "20230621"
+    },
+    {
+      "pcode": "G0340003",
+      "name": "所得稅法",
+      "category": "法律",
+      "total_articles": 198,
+      "active_articles": 165,
+      "deleted_articles": 33,
+      "modified_date": "20260911"
+    },
+    {
+      "pcode": "K0090001",
+      "name": "民用航空法",
+      "category": "法律",
+      "total_articles": 196,
+      "active_articles": 186,
+      "deleted_articles": 10,
+      "modified_date": "20230628"
+    },
+    {
+      "pcode": "B0010004",
+      "name": "強制執行法",
+      "category": "法律",
+      "total_articles": 185,
+      "active_articles": 178,
+      "deleted_articles": 7,
+      "modified_date": "20190529"
+    },
+    {
+      "pcode": "A0030055",
+      "name": "行政程序法",
+      "category": "法律",
+      "total_articles": 176,
+      "active_articles": 174,
+      "deleted_articles": 2,
+      "modified_date": "20210120"
+    },
+    {
+      "pcode": "A0000001",
+      "name": "中華民國憲法",
+      "category": "憲法",
+      "total_articles": 175,
+      "active_articles": 175,
+      "deleted_articles": 0,
+      "modified_date": "19470101"
+    },
+    {
+      "pcode": "J0070007",
+      "name": "專利法",
+      "category": "法律",
+      "total_articles": 168,
+      "active_articles": 168,
+      "deleted_articles": 0,
+      "modified_date": "20220504"
+    },
+    {
+      "pcode": "B0010042",
+      "name": "消費者債務清理條例",
+      "category": "法律",
+      "total_articles": 167,
+      "active_articles": 167,
+      "deleted_articles": 0,
+      "modified_date": "20210616"
+    }
+  ]
+}

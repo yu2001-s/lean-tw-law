@@ -1,0 +1,6 @@
+name = "tw-law"
+version = "0.1.0"
+defaultTargets = ["TwLaw"]
+
+[[lean_lib]]
+name = "TwLaw"

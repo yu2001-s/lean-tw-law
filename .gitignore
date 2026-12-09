@@ -3,6 +3,7 @@ data/raw/
 data/corpus.json
 data/refs.jsonl
 data/faults_raw.jsonl
+results/refs_verified.jsonl
 __pycache__/
 *.pyc
 .venv/

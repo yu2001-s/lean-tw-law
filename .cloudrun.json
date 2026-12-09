@@ -1,0 +1,8 @@
+{
+  "_about": "Run Lean 4 builds and full-corpus verification on a cloud Linux VM.",
+  "provider": "auto",
+  "setup": "export PATH=\"$HOME/.elan/bin:$PATH\"; command -v lake >/dev/null 2>&1 || (curl --proto '=https' --tlsv1.2 -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.19.0 && export PATH=\"$HOME/.elan/bin:$PATH\")",
+  "discard": [".lake/**"],
+  "heartbeat": 30,
+  "max_upload_mb": 200
+}
