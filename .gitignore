@@ -1,0 +1,9 @@
+.lake/
+data/raw/
+data/corpus.json
+data/refs.jsonl
+data/faults_raw.jsonl
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
